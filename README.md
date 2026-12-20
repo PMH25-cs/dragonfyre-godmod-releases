@@ -17,13 +17,13 @@
 
 <p>
   <a href="https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest">
-    <img src="https://img.shields.io/badge/Phiên_Bản-V3.1_Latest-d4a24c?style=flat-square&logo=github&logoColor=white" alt="Version V3.1" />
+    <img src="https://img.shields.io/badge/Phiên_Bản-V3.1.2_Latest-d4a24c?style=flat-square&logo=github&logoColor=white" alt="Version V3.1.2" />
   </a>
   <img src="https://img.shields.io/badge/Minecraft-1.20.1-52a535?style=flat-square&logo=minecraft&logoColor=white" alt="Minecraft 1.20.1" />
   <img src="https://img.shields.io/badge/Forge-47.4.29-1f3a60?style=flat-square" alt="Forge 47.4.29" />
   <img src="https://img.shields.io/badge/Mods-353_JARs-7c3aed?style=flat-square" alt="353 Mods" />
   <img src="https://img.shields.io/badge/Việt_Hóa-54.433_Chuỗi_(228_Mod)-e11d48?style=flat-square" alt="Vietnamese Localization" />
-  <img src="https://img.shields.io/badge/Launcher-CiscoLauncher_v1.9.0-0ea5e9?style=flat-square" alt="CiscoLauncher v1.9.0" />
+  <img src="https://img.shields.io/badge/Launcher-CiscoLauncher_v1.9.3-0ea5e9?style=flat-square" alt="CiscoLauncher v1.9.3" />
 </p>
 
 <p>
@@ -127,7 +127,7 @@ flowchart LR
 
 | Thần Khí Mới | Điều Kiện Sở Hữu | Chiêu Thức & Điểm Thú Vị Riêng |
 | :--- | :--- | :--- |
-| **🏹 Astral Horizon Bow**<br/>*Nâng từ Awakened Rainfall Serenity* | HP ≥ `500` · Full 4 món **Fallen Hero+** · PST `110/110` | **Vũ Trụ Vẫn Lạc** *(Hiến tế 25% HP · CD 120s)* — Dựng bằng mod Java renderer riêng (`dragonfyre_astral`) với **hào quang dải chuyển Pastel 7 màu**, vòng phép ngang 2 tầng & 3 quả cầu tinh tú lao nổ đóng băng/tỏa khí Pastel. Giáng thương xuyên cơ chế chống sốc Boss, bất động 3s, đào hố **Đá Mặt Trăng** kết liễu thường trong 60s đầu rồi hóa thành **vùng Đất Thánh vĩnh viễn** vươn cao mờ dần lên bầu trời khiến sinh vật bước vào lơ lửng dãy dụa! |
+| **🏹 Astral Horizon Bow**<br/>*Nâng từ Awakened Rainfall Serenity* | HP ≥ `500` · Full 4 món **Fallen Hero+** · PST `110/110` | **Vũ Trụ Vẫn Lạc** *(Không tốn HP · Mọi độ cao · 0 tự sát thương · CD 120s)* — Dựng bằng mod Java renderer riêng (`dragonfyre_astral`) với **hào quang dải chuyển Pastel 7 màu**, vòng phép ngang 2 tầng, mũi tên **bay thẳng tắp không rơi trọng lực** & 3 quả cầu tinh tú lao nổ đóng băng/tỏa khí Pastel. 24 Mũi Tên Tinh Tú giáng trước **ghim bất động mục tiêu tại đúng vị trí 3D** (kể cả trên không), sau đó **Trường Thương Tinh Tú** khóa mục tiêu và giáng kết liễu xuyên chống sốc Boss; trên mặt đất đào hố **Đá Mặt Trăng** (không gây hại người chơi/thú nuôi) rồi hóa thành **vùng Đất Thánh vĩnh viễn** vươn cao mờ dần lên bầu trời! |
 | **🔥 Solaris Cataclysm Blade**<br/>*Nâng từ Awakened Solaris* | HP ≥ `550` · Full 4 món **Fell King+** · PST `110/110` · Đã hạ **Ignis** | **Hồng Liên Thái Dương** *(Hiến tế 20% HP · CD 90s)* — Xoay 6 cánh quạt dung nham xóa khiên & xé giáp địch rồi kích nổ **Siêu Tân Tinh**, tự nhận khiên lớn + Kháng Chịu III. |
 | **🩸 Abyssal Eclipse Scythe**<br/>*Nâng từ Awakened Keres* | HP ≥ `520` · Full 4 món **Fallen Hero+** · PST `110/110` · Hạ ≥ `20` loại Boss | **Huyết Nguyệt Đoạn Hồn** *(Hiến tế 30% HP hiện tại · CD 100s)* — Phóng xích huyết trói tối đa 8 mục tiêu, khóa hồi máu, kéo hút sinh lực rồi giật đứt hành quyết kẻ địch dưới 30% HP; có nội tại **Hộ Thân Hư Không** chống chết sốc. |
 | **⚡ Tempest Sovereign Halberd**<br/>*Nâng từ Awakened Ceraunus* | HP ≥ `500` · Full 4 món **Sylvi / Bjorn+** · PST `110/110` · Chí mạng ≥ `100%` | **Thiên Phạt Cửu Lôi** *(Hiến tế 20% HP · CD 95s)* — Hóa ảnh lôi bất tử chớp nháy qua 6 mục tiêu, dựng **Lồng Điện Từ Geodesic** trói thần 2.5s rồi giáng **Pháo Thiên Đỉnh** chấn động trời đất. |

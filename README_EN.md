@@ -4,7 +4,7 @@
 
 # 🐉 Cisco DragonFyre GodMod
 
-**A heartfelt Vietnamese localization & fan-made personal expansion built for fun on top of _Cisco's Fantasy Medieval RPG [Dragonfyre]_**
+**A Vietnamese localization & personal-taste reconfig expanded and developed from _Cisco's Fantasy Medieval RPG [Dragonfyre]_**
 
 <p>
   <a href="./README.md">

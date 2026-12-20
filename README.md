@@ -4,7 +4,7 @@
 
 # 🐉 Cisco DragonFyre GodMod
 
-**Bản Việt hóa tâm huyết & Reconfig mở rộng cho vui từ _Cisco's Fantasy Medieval RPG [Dragonfyre]_**
+**Bản Việt hóa & Reconfig theo sở thích cá nhân được mở rộng và phát triển từ _Cisco's Fantasy Medieval RPG [Dragonfyre]_**
 
 <p>
   <a href="./README.md">

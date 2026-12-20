@@ -17,13 +17,13 @@
 
 <p>
   <a href="https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest">
-    <img src="https://img.shields.io/badge/Release-V3.1_Latest-d4a24c?style=flat-square&logo=github&logoColor=white" alt="Version V3.1" />
+    <img src="https://img.shields.io/badge/Release-V3.1.2_Latest-d4a24c?style=flat-square&logo=github&logoColor=white" alt="Version V3.1.2" />
   </a>
   <img src="https://img.shields.io/badge/Minecraft-1.20.1-52a535?style=flat-square&logo=minecraft&logoColor=white" alt="Minecraft 1.20.1" />
   <img src="https://img.shields.io/badge/Forge-47.4.29-1f3a60?style=flat-square" alt="Forge 47.4.29" />
   <img src="https://img.shields.io/badge/Mods-353_JARs-7c3aed?style=flat-square" alt="353 Mods" />
   <img src="https://img.shields.io/badge/Vietnamese_i18n-54,433_Strings_(228_Mods)-e11d48?style=flat-square" alt="Vietnamese Localization" />
-  <img src="https://img.shields.io/badge/Launcher-CiscoLauncher_v1.9.0-0ea5e9?style=flat-square" alt="CiscoLauncher v1.9.0" />
+  <img src="https://img.shields.io/badge/Launcher-CiscoLauncher_v1.9.3-0ea5e9?style=flat-square" alt="CiscoLauncher v1.9.3" />
 </p>
 
 <p>
@@ -127,7 +127,7 @@ For players who love chasing iconic endgame gear, this reconfig adds a two-tier 
 
 | Celestial Relic | Survival Mastery Requirements | Signature Ultimate & Identity |
 | :--- | :--- | :--- |
-| **🏹 Astral Horizon Bow**<br/>*From Awakened Rainfall Serenity* | HP ≥ `500` · Full 4pc **Fallen Hero+** · PST `110/110` | **Cosmic Downfall** *(25% Max HP sacrifice · 120s CD)* — Powered by a custom Java 3D renderer (`dragonfyre_astral`) featuring a **7-color pastel aura ribbon**, dual horizontal magic circles, and 3 homing star orbs that freeze targets or burst into pastel shockwaves. Its falling spear pierces boss anti-shock caps, roots any target for 3s, carves a cracked **Lunar Stone crater** lethal to non-Tier-3+ mobs for 60s, then transforms into a **permanent Hallowed Ground** soaring skyward that levitates intruders in a struggling pose! |
+| **🏹 Astral Horizon Bow**<br/>*From Awakened Rainfall Serenity* | HP ≥ `500` · Full 4pc **Fallen Hero+** · PST `110/110` | **Cosmic Downfall** *(0 HP Cost · Any Altitude · Zero Self-Damage · 120s CD)* — Powered by a custom Java 3D renderer (`dragonfyre_astral`) featuring a **7-color pastel aura ribbon**, dual horizontal magic circles, **laser-straight zero-gravity arrows**, and 3 homing star orbs that freeze targets or burst into pastel shockwaves. 24 Star-Arrows plunge first to **pin every hit foe motionless in place** (even mid-air), then the **Celestial Spear** locks on and executes them through boss anti-shock caps; ground casts carve a **Lunar Stone crater** (safe for players & pets) that transforms into a **permanent Hallowed Ground** soaring skyward! |
 | **🔥 Solaris Cataclysm Blade**<br/>*From Awakened Solaris* | HP ≥ `550` · Full 4pc **Fell King+** · PST `110/110` · Defeated **Ignis** | **Crimson Solar Lotus** *(20% Max HP · 90s CD)* — Spins 6 orbital magma blades that strip absorption shields and shred armor before detonating in a **Supernova Implosion**, granting a massive barrier + Resistance III. |
 | **🩸 Abyssal Eclipse Scythe**<br/>*From Awakened Keres* | HP ≥ `520` · Full 4pc **Fallen Hero+** · PST `110/110` · `20+` unique bosses slain | **Blood-Moon Severance** *(30% Current HP · 100s CD)* — Tethers up to 8 foes with crimson soul chains, blocks healing, siphons life, and snaps the chains to execute weakened non-Trial-5 foes below 30% HP; includes **Void Aegis** anti-oneshot protection. |
 | **⚡ Tempest Sovereign Halberd**<br/>*From Awakened Ceraunus* | HP ≥ `500` · Full 4pc **Sylvi / Bjorn+** · PST `110/110` · Crit Chance ≥ `100%` | **Ninefold Sky Judgment** *(20% Max HP · 95s CD)* — Invulnerable phantom lightning blink across up to 6 targets, slamming home to raise a **Geodesic Magnetic Thunder Dome** (2.5s hard root) followed by an **Orbital Railgun** strike. |

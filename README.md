@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero_banner.jpg" alt="Cisco DragonFyre GodMod V3.1 Banner" width="100%" />
+<img src="./assets/hero_banner.jpg" alt="Cisco DragonFyre GodMod V3.1.2 Banner" width="100%" />
 
 # 🐉 Cisco DragonFyre GodMod
 
@@ -121,7 +121,7 @@ flowchart LR
   - Mở khóa **Ý Chỉ Thần Quyền Cấp V**, 2 bộ trang bị tối thượng không hiệu ứng bất lợi và **Cơ chế Giải Ấn** (tự mở khóa lại các vật phẩm bị phong ấn theo tiến trình từng người chơi).
 - **Mở rộng Nhiệm Vụ & Kỹ Năng Hóa Thần:** Cập nhật **22 chương FTB Quests** bổ sung các Boss lớn còn thiếu & chuỗi khảo nghiệm cuối game, kèm hệ thống kỹ năng chủ động **Ý Chỉ Thần Quyền (Cấp 0 → V)** với **3 Con Đường Thần Ước** đổi linh hoạt (*Phá Giới / Tinh Tú / Thánh Thuẫn*), HUD riêng và phím tắt nhanh (`/thanquyen`).
 
-### ⚔️ Vũ Khí Mới & Bộ 5 Thần Khí Tối Thượng (Tâm Điểm V3.1)
+### ⚔️ Vũ Khí Mới & Bộ 5 Thần Khí Tối Thượng (Tâm Điểm V3.1 – V3.1.2)
 
 Để người chơi có thêm mục tiêu săn tìm thú vị, mình bổ sung lộ trình nâng cấp 2 tầng: từ **13 Vũ Khí Thức Tỉnh (*Awakened Weapons* · sẵn 4 Sockets)** rèn từ nguyên liệu Boss, tiến tới rèn **Khối Frigidium** + vật phẩm đặc biệt **Celestial Sovereign Ingot** để đúc nên **5 Thần Khí Tối Thượng** — mỗi cây có **một chiêu thức và bản sắc hiệu ứng hoàn toàn riêng biệt** cùng điều kiện sở hữu cực khó ở chế độ Sinh Tồn:
 
@@ -168,30 +168,30 @@ flowchart LR
 
 Cân bằng trong bản này **chỉ là một phần nhỏ** để chuyến phiêu lưu đỡ bị "tụt mood" bởi những lỗi vặt hay các bức tường vô lý, vẫn giữ nguyên độ thử thách hấp dẫn của bản gốc:
 
-- **Sửa các lỗi gây ức chế:** Khắc phục triệt để lỗi trang sức **Curios + Apotheosis không nhận chỉ số khi mới vào world**, chặn tình trạng **tự đánh tự chết do phản sát thương**, sửa lỗi tầm nhìn trong dung nham, vá *Dementor*, vá hiệu ứng tồn dư (`dragonfyre_effect_fix`) và tối ưu cache tìm kiếm kho đồ EMI/JEI & Passive Skill Tree.
-- **Làm mượt các trận Boss cuối:** Áp trần *L2Hostility Adaptive* ở **5 cộng dồn** (có tự giảm theo thời gian để trận đánh dài không tụt sát thương về 0), thêm **Boss Combat Overhaul v1** giúp đòn mạnh của *Descended Cisco* & *Pantheon IV* có vòng cảnh báo rõ ràng, tôn trọng né *Combat Roll* / *Totem* và không phá nát độ bền giáp.
+- **Sửa các lỗi gây ức chế:** Khắc phục triệt để lỗi trang sức **Curios + Apotheosis không nhận chỉ số khi mới vào world**, sửa tìm kiếm trên Thiết Bị Đầu Cuối (*Tom's Simple Storage*), rương *Quark*, balo/rương *Sophisticated* & chặn EMI cướp phím (hỗ trợ tiếng Việt không dấu), chặn tình trạng **tự đánh tự chết do phản sát thương**, sửa lỗi tầm nhìn trong dung nham, vá *Dementor*, vá hiệu ứng tồn dư (`dragonfyre_effect_fix`) và tối ưu cache tìm kiếm kho đồ EMI/JEI & Passive Skill Tree.
+- **Làm mượt các trận chiến cuối game:** Áp **trần sức mạnh 3 tầng** cho quái thường và quái tinh anh (giữ nguyên quyền uy hơn 110 Boss lớn, thêm trần chống sốc 30%/50% cho giáp `Fallen+` xuyên phong ấn), nâng giới hạn đeo **`Infinity Glove` lên tối đa 2 chiếc** (`+10` ô Nhẫn, `+2` ô Bùa), áp trần *L2Hostility Adaptive* ở **5 cộng dồn**, và thêm **Boss Combat Overhaul v1** cho *Descended Cisco* & *Pantheon IV* (vòng cảnh báo rõ ràng, tôn trọng *Combat Roll* / *Totem*, không phá độ bền giáp).
 - **Sắp xếp lại phần thưởng hợp lý hơn:** Phân **116 Boss** thành **5 Bậc**, thêm **Quà Hạ Lần Đầu**, làm sạch rương hầm ngục thường khỏi đồ cuối game để cảm giác săn Boss xứng đáng hơn, và kết nối cộng hưởng Pháp Sư giữa **Ars Nouveau × Iron's Spellbooks**.
 
 ---
 
 ## 🚀 CiscoLauncher & Hướng Dẫn Cài Đặt
 
-Để mọi người (kể cả các bạn không rành cài Forge hay chép mod thủ công) có thể vào chơi dễ dàng nhất, mình có viết kèm **`CiscoLauncher.exe`** (v1.9.0, gọn nhẹ `21.46 MB` trên Windows):
+Để mọi người (kể cả các bạn không rành cài Forge hay chép mod thủ công) có thể vào chơi dễ dàng nhất, mình có viết kèm **`CiscoLauncher.exe`** (v1.9.3, gọn nhẹ `21,47 MB` trên Windows):
 
-- **1-Click cài đặt & tự cập nhật thông minh:** Tự tải gói cài đặt, tự cập nhật bằng **Delta Patch** (chỉ ~119 MB từ V3.0 lên V3.1 thay vì tải lại toàn bộ 1.35 GB), tự kiểm tra **SHA-256** cho toàn bộ **9.487 tệp** và **bảo vệ tuyệt đối thư mục `saves/` cùng cài đặt cá nhân**.
+- **1-Click cài đặt & tự cập nhật thông minh:** Tự tải gói cài đặt, tự cập nhật bằng **Delta Patch** (chỉ ~1 MB từ V3.1.1 lên V3.1.2 thay vì tải lại toàn bộ 1,32 GB), tự kiểm tra **SHA-256** cho toàn bộ **9.490 tệp** và **bảo vệ tuyệt đối thư mục `saves/` cùng cài đặt cá nhân**.
 - **5 Hồ sơ tối ưu sẵn cho mọi cấu hình máy:** Từ **Siêu Nhẹ** (`4 GB JVM`, không Shader cho laptop 8 GB RAM) → **Nhẹ** → **Cân Bằng** → **Cao** → **Tối Đa Ultra** (kèm 8 mức Shader).
 - **Trợ lý 3D Mascot vui mắt:** 18 model tích hợp sẵn (`6` Anime YSM · `5` Boss của modpack · `7` Classic) + hỗ trợ thêm model *Yes Steve Model* riêng của bạn.
 
 ### 📥 Cách Cài Nhanh (Khuyên Dùng)
-1. Tải **`CiscoLauncher.exe`** tại trang [**Releases mới nhất (V3.1)**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest).
+1. Tải **`CiscoLauncher.exe`** tại trang [**Releases mới nhất (V3.1.2)**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest).
 2. Đặt vào một thư mục riêng không dấu tiếng Việt (ví dụ `D:\DragonFyre GodMod\`) rồi mở lên.
 3. Chờ launcher tự tải & xác thực tệp, chọn **Hồ Sơ Tối Ưu** vừa với máy bạn trong tab **Tối Ưu**, nhập tên nhân vật và bấm **Vào Game**!
 
 <details>
 <summary>📦 Hoặc tải thủ công Full Pack / Delta Patch & xem thông số kỹ thuật</summary>
 
-- **Phiên bản hiện tại:** `V3.1` · Minecraft `1.20.1` · Forge `47.4.29` · `353` mods JAR (`2` Java mod tùy chỉnh: `dragonfyre_astral`, `dragonfyre_effect_fix`) · `35` KubeJS scripts (`4` startup / `20` server / `11` client).
-- **Link tải thủ công toàn bộ gói (Full 2 phần + 5 gói Delta Patch V2.6→V3.0 lên V3.1):** [**GitHub Releases — Tag `v3.1`**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/tag/v3.1)
+- **Phiên bản hiện tại:** `V3.1.2` · Minecraft `1.20.1` · Forge `47.4.29` · `353` mods JAR (`2` Java mod tùy chỉnh: `dragonfyre_astral`, `dragonfyre_effect_fix`) · `38` KubeJS scripts (`4` startup / `22` server / `12` client).
+- **Link tải thủ công toàn bộ gói (Full 2 phần + 7 gói Delta Patch V2.6→V3.1.1 lên V3.1.2):** [**GitHub Releases — Tag `v3.1.2`**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/tag/v3.1.2)
 
 | Hồ Sơ Tối Ưu (CiscoLauncher) | Máy Khuyên Dùng | RAM JVM | Tầm Nhìn |
 | :--- | :--- | :---: | :---: |
@@ -204,8 +204,10 @@ Cân bằng trong bản này **chỉ là một phần nhỏ** để chuyến phi
 </details>
 
 <details>
-<summary>📜 Xem tóm tắt hành trình các phiên bản (V2.0 → V3.1)</summary>
+<summary>📜 Xem tóm tắt hành trình các phiên bản (V2.0 → V3.1.2)</summary>
 
+- **V3.1.2:** Áp trần sức mạnh 3 tầng cho quái thường & tinh anh (kèm trần chống sốc 30%/50% cho giáp `Fallen+` xuyên phong ấn), cho đeo tối đa 2 `Infinity Glove`, đại tu *Astral Horizon Bow* (kích hoạt mọi độ cao, 2 nhịp ghim trước kết liễu sau, mũi tên bay thẳng không rơi trọng lực, bỏ hiến tế 25% HP và miễn nhiễm cho người chơi/thú nuôi).
+- **V3.1.1:** Sửa triệt để tìm kiếm ở Thiết Bị Đầu Cuối (*Tom's Simple Storage*), rương *Quark*, balo/rương *Sophisticated* & chặn EMI cướp phím (hỗ trợ tiếng Việt không dấu), sửa điều kiện Ma Lực của *Chronos Eternity Staff* và cải thiện tự cập nhật ngầm cho *CiscoLauncher*.
 - **V3.1:** Đại tu *Astral Horizon Bow* (dải sáng Pastel 7 màu, 3 cầu tinh tú, hố Đá Mặt Trăng hóa Đất Thánh vĩnh viễn), thêm *Khối Frigidium* & *Celestial Sovereign Ingot*, làm mới 5 Thần Khí với 5 tuyệt kỹ tách biệt và điều kiện sở hữu cực khó, tối ưu sâu hiệu năng render & server tick.
 - **V3.0:** Ra mắt *Ải V — Vô Thượng Cảnh Giới*, *Ý Chỉ Thần Quyền Cấp V*, cơ chế *Giải Ấn*, chuỗi *Pantheon I–IV* đánh đôi Boss tuần tự và đồng bộ 3 bộ sách hướng dẫn + `/tra`.
 - **V2.8.1:** Tối ưu tìm kiếm kho đồ EMI/JEI & cache Passive Skill Tree, sửa lỗi đồng bộ chỉ số trang sức Curios lúc mới tải thế giới.

@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero_banner.jpg" alt="Cisco DragonFyre GodMod V3.1.2 Banner" width="100%" />
+<img src="./assets/hero_banner.jpg" alt="Cisco DragonFyre GodMod V3.1.3 Banner" width="100%" />
 
 # 🐉 Cisco DragonFyre GodMod
 
@@ -17,7 +17,7 @@
 
 <p>
   <a href="https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest">
-    <img src="https://img.shields.io/badge/Release-V3.1.2_Latest-d4a24c?style=flat-square&logo=github&logoColor=white" alt="Version V3.1.2" />
+    <img src="https://img.shields.io/badge/Release-V3.1.3_Latest-d4a24c?style=flat-square&logo=github&logoColor=white" alt="Version V3.1.3" />
   </a>
   <img src="https://img.shields.io/badge/Minecraft-1.20.1-52a535?style=flat-square&logo=minecraft&logoColor=white" alt="Minecraft 1.20.1" />
   <img src="https://img.shields.io/badge/Forge-47.4.29-1f3a60?style=flat-square" alt="Forge 47.4.29" />
@@ -171,20 +171,20 @@ Balance tuning is only a small part of this project — just enough to smooth ou
 
 To make jumping in effortless for everyone, the pack ships with a lightweight custom Windows launcher — **`CiscoLauncher.exe`** (v1.9.3, `21.47 MB`):
 
-- **1-Click Install & Delta Updates:** Downloads the pack automatically, uses tiny **Delta Patches** (~1 MB from V3.1.1 to V3.1.2 instead of re-downloading 1.32 GB), verifies all **9,490 files via SHA-256**, and **always protects your `saves/` and personal settings**.
+- **1-Click Install & Delta Updates:** Downloads the pack automatically, uses tiny **Delta Patches** (under 1 MB for minor updates instead of re-downloading 1.32 GB), verifies all pack files via **SHA-256**, and **always protects your `saves/` and personal settings**.
 - **5 Hardware Optimization Presets:** From *Ultra Low* (4 GB JVM, no shaders — smooth on 8 GB RAM laptops) all the way up to *Ultra Cinematic* (10 GB JVM + Complementary Ultra).
 - **Interactive 3D Mascot Assistant:** 18 built-in models (6 YSM Anime · 5 Modpack Bosses · 7 Classics) plus support for your own custom *Yes Steve Model* folder.
 
 ### 📥 Quick Install (Recommended)
-1. Download **`CiscoLauncher.exe`** from the [**Latest Release (V3.1.2)**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest).
+1. Download **`CiscoLauncher.exe`** from the [**Latest Release (V3.1.3)**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest).
 2. Place it in a clean folder (e.g. `D:\DragonFyre GodMod\`) and launch it.
 3. Let it install/verify files automatically, pick the **Optimization Preset** matching your PC, enter your player name, and hit **Play**!
 
 <details>
 <summary>📦 Manual downloads, hardware presets & technical summary</summary>
 
-- **Current Version:** `V3.1.2` · Minecraft `1.20.1` · Forge `47.4.29` · `353` mod JARs (including 2 custom Java mods: `dragonfyre_astral` & `dragonfyre_effect_fix`) · `38` Strict Rhino ES5 KubeJS scripts (`4` startup / `22` server / `12` client).
-- **Manual ZIPs & Delta Patches (V2.6–V3.1.1 → V3.1.2):** [**GitHub Releases — Tag `v3.1.2`**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/tag/v3.1.2)
+- **Current Version:** `V3.1.3` · Minecraft `1.20.1` · Forge `47.4.29` · `353` mod JARs (including 2 custom Java mods: `dragonfyre_astral` & `dragonfyre_effect_fix`) · `38` Strict Rhino ES5 KubeJS scripts (`4` startup / `22` server / `12` client).
+- **Manual ZIPs & Delta Patches (V2.6–V3.1.2 → V3.1.3):** [**GitHub Releases — Tag `v3.1.3`**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/tag/v3.1.3)
 
 | Optimization Preset | Recommended Hardware | JVM RAM | Render Distance |
 | :--- | :--- | :---: | :---: |

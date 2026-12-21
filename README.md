@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero_banner.jpg" alt="Cisco DragonFyre GodMod V3.1.2 Banner" width="100%" />
+<img src="./assets/hero_banner.jpg" alt="Cisco DragonFyre GodMod V3.1.3 Banner" width="100%" />
 
 # 🐉 Cisco DragonFyre GodMod
 
@@ -17,7 +17,7 @@
 
 <p>
   <a href="https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest">
-    <img src="https://img.shields.io/badge/Phiên_Bản-V3.1.2_Latest-d4a24c?style=flat-square&logo=github&logoColor=white" alt="Version V3.1.2" />
+    <img src="https://img.shields.io/badge/Phiên_Bản-V3.1.3_Latest-d4a24c?style=flat-square&logo=github&logoColor=white" alt="Version V3.1.3" />
   </a>
   <img src="https://img.shields.io/badge/Minecraft-1.20.1-52a535?style=flat-square&logo=minecraft&logoColor=white" alt="Minecraft 1.20.1" />
   <img src="https://img.shields.io/badge/Forge-47.4.29-1f3a60?style=flat-square" alt="Forge 47.4.29" />
@@ -178,20 +178,20 @@ Cân bằng trong bản này **chỉ là một phần nhỏ** để chuyến phi
 
 Để mọi người (kể cả các bạn không rành cài Forge hay chép mod thủ công) có thể vào chơi dễ dàng nhất, mình có viết kèm **`CiscoLauncher.exe`** (v1.9.3, gọn nhẹ `21,47 MB` trên Windows):
 
-- **1-Click cài đặt & tự cập nhật thông minh:** Tự tải gói cài đặt, tự cập nhật bằng **Delta Patch** (chỉ ~1 MB từ V3.1.1 lên V3.1.2 thay vì tải lại toàn bộ 1,32 GB), tự kiểm tra **SHA-256** cho toàn bộ **9.490 tệp** và **bảo vệ tuyệt đối thư mục `saves/` cùng cài đặt cá nhân**.
+- **1-Click cài đặt & tự cập nhật thông minh:** Tự tải gói cài đặt, tự cập nhật bằng **Delta Patch** (gói vá nhẹ chỉ vài trăm KB–1 MB thay vì tải lại toàn bộ 1,32 GB), tự kiểm tra **SHA-256** cho toàn bộ tệp gói và **bảo vệ tuyệt đối thư mục `saves/` cùng cài đặt cá nhân**.
 - **5 Hồ sơ tối ưu sẵn cho mọi cấu hình máy:** Từ **Siêu Nhẹ** (`4 GB JVM`, không Shader cho laptop 8 GB RAM) → **Nhẹ** → **Cân Bằng** → **Cao** → **Tối Đa Ultra** (kèm 8 mức Shader).
 - **Trợ lý 3D Mascot vui mắt:** 18 model tích hợp sẵn (`6` Anime YSM · `5` Boss của modpack · `7` Classic) + hỗ trợ thêm model *Yes Steve Model* riêng của bạn.
 
 ### 📥 Cách Cài Nhanh (Khuyên Dùng)
-1. Tải **`CiscoLauncher.exe`** tại trang [**Releases mới nhất (V3.1.2)**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest).
+1. Tải **`CiscoLauncher.exe`** tại trang [**Releases mới nhất (V3.1.3)**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest).
 2. Đặt vào một thư mục riêng không dấu tiếng Việt (ví dụ `D:\DragonFyre GodMod\`) rồi mở lên.
 3. Chờ launcher tự tải & xác thực tệp, chọn **Hồ Sơ Tối Ưu** vừa với máy bạn trong tab **Tối Ưu**, nhập tên nhân vật và bấm **Vào Game**!
 
 <details>
 <summary>📦 Hoặc tải thủ công Full Pack / Delta Patch & xem thông số kỹ thuật</summary>
 
-- **Phiên bản hiện tại:** `V3.1.2` · Minecraft `1.20.1` · Forge `47.4.29` · `353` mods JAR (`2` Java mod tùy chỉnh: `dragonfyre_astral`, `dragonfyre_effect_fix`) · `38` KubeJS scripts (`4` startup / `22` server / `12` client).
-- **Link tải thủ công toàn bộ gói (Full 2 phần + 7 gói Delta Patch V2.6→V3.1.1 lên V3.1.2):** [**GitHub Releases — Tag `v3.1.2`**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/tag/v3.1.2)
+- **Phiên bản hiện tại:** `V3.1.3` · Minecraft `1.20.1` · Forge `47.4.29` · `353` mods JAR (`2` Java mod tùy chỉnh: `dragonfyre_astral`, `dragonfyre_effect_fix`) · `38` KubeJS scripts (`4` startup / `22` server / `12` client).
+- **Link tải thủ công toàn bộ gói (Full 2 phần + 8 gói Delta Patch V2.6→V3.1.2 lên V3.1.3):** [**GitHub Releases — Tag `v3.1.3`**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/tag/v3.1.3)
 
 | Hồ Sơ Tối Ưu (CiscoLauncher) | Máy Khuyên Dùng | RAM JVM | Tầm Nhìn |
 | :--- | :--- | :---: | :---: |
@@ -204,8 +204,9 @@ Cân bằng trong bản này **chỉ là một phần nhỏ** để chuyến phi
 </details>
 
 <details>
-<summary>📜 Xem tóm tắt hành trình các phiên bản (V2.0 → V3.1.2)</summary>
+<summary>📜 Xem tóm tắt hành trình các phiên bản (V2.0 → V3.1.3)</summary>
 
+- **V3.1.3:** Cân bằng lại mật độ công trình Boss lớn (Cataclysm, BOMD, Legendary Monsters, Woodland Mansion, Aether) và mở rộng bán kính tìm kiếm (`map=75`, `global=100`, `locate=130`), khôi phục quần xã BWG & Ars Nouveau cho Tiền Đồn/Làng/Stronghold, khóa phân tầng độ hiếm Apotheosis cho The Aether, bổ sung đủ khuôn rèn BetterNether vào trao đổi Piglin và sửa lỗi bảng rơi rỗng/thừa.
 - **V3.1.2:** Áp trần sức mạnh 3 tầng cho quái thường & tinh anh (kèm trần chống sốc 30%/50% cho giáp `Fallen+` xuyên phong ấn), cho đeo tối đa 2 `Infinity Glove`, đại tu *Astral Horizon Bow* (kích hoạt mọi độ cao, 2 nhịp ghim trước kết liễu sau, mũi tên bay thẳng không rơi trọng lực, bỏ hiến tế 25% HP và miễn nhiễm cho người chơi/thú nuôi).
 - **V3.1.1:** Sửa triệt để tìm kiếm ở Thiết Bị Đầu Cuối (*Tom's Simple Storage*), rương *Quark*, balo/rương *Sophisticated* & chặn EMI cướp phím (hỗ trợ tiếng Việt không dấu), sửa điều kiện Ma Lực của *Chronos Eternity Staff* và cải thiện tự cập nhật ngầm cho *CiscoLauncher*.
 - **V3.1:** Đại tu *Astral Horizon Bow* (dải sáng Pastel 7 màu, 3 cầu tinh tú, hố Đá Mặt Trăng hóa Đất Thánh vĩnh viễn), thêm *Khối Frigidium* & *Celestial Sovereign Ingot*, làm mới 5 Thần Khí với 5 tuyệt kỹ tách biệt và điều kiện sở hữu cực khó, tối ưu sâu hiệu năng render & server tick.

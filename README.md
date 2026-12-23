@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero_banner.jpg" alt="Cisco DragonFyre GodMod V3.1.4 Banner" width="100%" />
+<img src="./assets/hero_banner.jpg" alt="Cisco DragonFyre GodMod V3.1.5 Banner" width="100%" />
 
 # 🐉 Cisco DragonFyre GodMod
 
@@ -17,7 +17,7 @@
 
 <p>
   <a href="https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest">
-    <img src="https://img.shields.io/badge/Phiên_Bản-V3.1.4_Latest-d4a24c?style=flat-square&logo=github&logoColor=white" alt="Version V3.1.4" />
+    <img src="https://img.shields.io/badge/Phiên_Bản-V3.1.5_Latest-d4a24c?style=flat-square&logo=github&logoColor=white" alt="Version V3.1.5" />
   </a>
   <img src="https://img.shields.io/badge/Minecraft-1.20.1-52a535?style=flat-square&logo=minecraft&logoColor=white" alt="Minecraft 1.20.1" />
   <img src="https://img.shields.io/badge/Forge-47.4.29-1f3a60?style=flat-square" alt="Forge 47.4.29" />
@@ -183,15 +183,15 @@ Cân bằng trong bản này **chỉ là một phần nhỏ** để chuyến phi
 - **Trợ lý 3D Mascot vui mắt:** 18 model tích hợp sẵn (`6` Anime YSM · `5` Boss của modpack · `7` Classic) + hỗ trợ thêm model *Yes Steve Model* riêng của bạn.
 
 ### 📥 Cách Cài Nhanh (Khuyên Dùng)
-1. Tải **`CiscoLauncher.exe`** tại trang [**Releases mới nhất (V3.1.4)**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest).
+1. Tải **`CiscoLauncher.exe`** tại trang [**Releases mới nhất (V3.1.5)**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest).
 2. Đặt vào một thư mục riêng không dấu tiếng Việt (ví dụ `D:\DragonFyre GodMod\`) rồi mở lên.
 3. Chờ launcher tự tải & xác thực tệp, chọn **Hồ Sơ Tối Ưu** vừa với máy bạn trong tab **Tối Ưu**, nhập tên nhân vật và bấm **Vào Game**!
 
 <details>
 <summary>📦 Hoặc tải thủ công Full Pack / Delta Patch & xem thông số kỹ thuật</summary>
 
-- **Phiên bản hiện tại:** `V3.1.4` · Minecraft `1.20.1` · Forge `47.4.29` · `353` mods JAR (`2` Java mod tùy chỉnh: `dragonfyre_astral`, `dragonfyre_effect_fix`) · `38` KubeJS scripts (`4` startup / `22` server / `12` client).
-- **Link tải thủ công toàn bộ gói (Full 2 phần + 9 gói Delta Patch V2.6→V3.1.3 lên V3.1.4):** [**GitHub Releases — Tag `v3.1.4`**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/tag/v3.1.4)
+- **Phiên bản hiện tại:** `V3.1.5` · Minecraft `1.20.1` · Forge `47.4.29` · `353` mods JAR (`2` Java mod tùy chỉnh: `dragonfyre_astral`, `dragonfyre_effect_fix`) · `38` KubeJS scripts (`4` startup / `22` server / `12` client).
+- **Link tải thủ công toàn bộ gói (Full 2 phần + 10 gói Delta Patch V2.6→V3.1.4 lên V3.1.5):** [**GitHub Releases — Tag `v3.1.5`**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/tag/v3.1.5)
 
 | Hồ Sơ Tối Ưu (CiscoLauncher) | Máy Khuyên Dùng | RAM JVM | Tầm Nhìn |
 | :--- | :--- | :---: | :---: |
@@ -204,8 +204,9 @@ Cân bằng trong bản này **chỉ là một phần nhỏ** để chuyến phi
 </details>
 
 <details>
-<summary>📜 Xem tóm tắt hành trình các phiên bản (V2.0 → V3.1.4)</summary>
+<summary>📜 Xem tóm tắt hành trình các phiên bản (V2.0 → V3.1.5)</summary>
 
+- **V3.1.5:** Cho phép người chơi bình thường không đeo *Ring of the Seven Curses* chế tạo toàn bộ 43 vật phẩm bị nguyền rủa (*Enigmatic Legacy* & *Enigmatic Addons*), đồng bộ hiển thị/tự điền `+` trên EMI/JEI và mở khóa đủ 17 công thức trong Recipe Book (`ZZZ_CiscoRPG_Master_Data`); đồng thời mã hóa toàn bộ mô tả/chỉ số/phù phép (kể cả dòng bổ sung từ Apotheosis/Curios/KubeJS/EMI và khung xem trước `player == null`) nhưng giữ nguyên dòng tên vật phẩm cùng dòng cảnh báo đỏ sẫm, làm mới cache tìm kiếm tooltip khi đổi nhẫn/Creative, và siết chặt chặn sử dụng trên mọi cơ chế (chuột phải, đánh cận chiến, ăn/đỡ khiên, Curios kèm tự hoàn trả đồ đeo lậu từ save cũ, chỉ số cầm tay/tay phụ, nội tại túi đồ & phím tắt, Đe nạp *Totem of Malice*, và dùng *Curse Transposer*/*Bless Amplifier* trong bàn chế tạo).
 - **V3.1.4:** Kích hoạt chỉ số May Mắn (`Luck`) trên cả 6 nhóm rương công trình (giữ nguyên tuyệt đối tỷ lệ Xu & Túi Quà), bổ sung dàn vũ khí độc bản hiếm/cực hiếm theo từng bậc (loại trừ vũ khí thức tỉnh, Radiant Ruby và endgame) cùng tỷ lệ nhỏ nguyên liệu quý như `Chaos Ingot` (`<1%` ở mức Luck cơ bản tại The End), đồng thời nới nhẹ tỷ lệ xuất hiện đồ Affix & Ngọc khảm Apotheosis.
 
 - **V3.1.3:** Cân bằng lại mật độ công trình Boss lớn (Cataclysm, BOMD, Legendary Monsters, Woodland Mansion, Aether) và mở rộng bán kính tìm kiếm (`map=75`, `global=100`, `locate=130`), khôi phục quần xã BWG & Ars Nouveau cho Tiền Đồn/Làng/Stronghold, khóa phân tầng độ hiếm Apotheosis cho The Aether, bổ sung đủ khuôn rèn BetterNether vào trao đổi Piglin và sửa lỗi bảng rơi rỗng/thừa.

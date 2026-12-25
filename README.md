@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/Forge-47.4.29-1f3a60?style=flat-square" alt="Forge 47.4.29" />
   <img src="https://img.shields.io/badge/Mods-353_JARs-7c3aed?style=flat-square" alt="353 Mods" />
   <img src="https://img.shields.io/badge/Việt_Hóa-54.433_Chuỗi_(228_Mod)-e11d48?style=flat-square" alt="Vietnamese Localization" />
-  <img src="https://img.shields.io/badge/Launcher-CiscoLauncher_v1.9.3-0ea5e9?style=flat-square" alt="CiscoLauncher v1.9.3" />
+  <img src="https://img.shields.io/badge/Launcher-CiscoLauncher_v1.10.0-0ea5e9?style=flat-square" alt="CiscoLauncher v1.10.0" />
 </p>
 
 <p>
@@ -176,11 +176,25 @@ Cân bằng trong bản này **chỉ là một phần nhỏ** để chuyến phi
 
 ## 🚀 CiscoLauncher & Hướng Dẫn Cài Đặt
 
-Để mọi người (kể cả các bạn không rành cài Forge hay chép mod thủ công) có thể vào chơi dễ dàng nhất, mình có viết kèm **`CiscoLauncher.exe`** (v1.9.3, gọn nhẹ `21,47 MB` trên Windows):
+**`CiscoLauncher.exe` v1.10.0** trên Windows hỗ trợ cả máy chơi game và máy chạy server riêng.
 
 - **1-Click cài đặt & tự cập nhật thông minh:** Tự tải gói cài đặt, tự cập nhật bằng **Delta Patch** (gói vá nhẹ chỉ vài trăm KB–1 MB thay vì tải lại toàn bộ 1,32 GB), tự kiểm tra **SHA-256** cho toàn bộ tệp gói và **bảo vệ tuyệt đối thư mục `saves/` cùng cài đặt cá nhân**.
 - **5 Hồ sơ tối ưu sẵn cho mọi cấu hình máy:** Từ **Siêu Nhẹ** (`4 GB JVM`, không Shader cho laptop 8 GB RAM) → **Nhẹ** → **Cân Bằng** → **Cao** → **Tối Đa Ultra** (kèm 8 mức Shader).
 - **Trợ lý 3D Mascot vui mắt:** 18 model tích hợp sẵn (`6` Anime YSM · `5` Boss của modpack · `7` Classic) + hỗ trợ thêm model *Yes Steve Model* riêng của bạn.
+
+### Chế độ Chỉ chạy Server & Bảng điều khiển trên Windows
+
+Từ **CiscoLauncher v1.10.0**, cùng một tệp `CiscoLauncher.exe` tích hợp thêm chế độ **Chỉ chạy server** (`server_only`) với giao diện quản trị tách riêng, bỏ qua toàn bộ hiệu ứng 3D client và có nút quay về launcher chơi game bất cứ lúc nào:
+
+1. **Thiết lập 6 bước có kiểm tra điều kiện:** Chọn thư mục server riêng (tách khỏi thư mục game client), kiểm tra dung lượng trống (tối thiểu 15 GB, khuyến nghị 25 GB), RAM/CPU và Java 17 x64; lọc gói server-only giữ đúng **312 mod server** (bỏ `assets/`, `resourcepacks/`, `shaderpacks/`, `xaero/`, `fancymenu/` và 41 mod client-only; tùy chọn đồng bộ model *Yes Steve Model* mặc định tắt); xác nhận [EULA Minecraft](https://aka.ms/MinecraftEULA), chọn 1 trong 3 hồ sơ hiệu năng (**Tiết kiệm**, **Cân bằng Co-op**, **Hiệu năng tối đa**) cùng cơ chế sao lưu duy nhất (tự tránh xung đột giữa *Daemon Hot Backup* và *FTB Backups 2*); kiểm tra IP Tailscale, cổng TCP và Firewall; chạy thử lần đầu chờ *Sinytra Connector* remap (`PREPARING_CONNECTOR`) đến khi Forge báo `Done`.
+2. **Đóng giao diện không tắt server (`--server-daemon`):** Daemon nền giữ trực tiếp `stdin/stdout/stderr` của JVM và tự nối lại khi mở lại `CiscoLauncher.exe`. API mặc định chỉ lắng nghe `127.0.0.1` với bearer token ngẫu nhiên 32 byte mỗi phiên (giữ hoàn toàn ở lớp Python); chế độ quản trị từ xa qua Tailscale mặc định tắt và chỉ chấp nhận đúng IP Tailscale của máy kèm mật khẩu riêng tối thiểu 12 ký tự. Launcher không tự mở Firewall hay thay đổi thiết lập router.
+3. **Bảng điều khiển 7 tab cho vận hành dài ngày:**
+   - **Tổng quan & Console:** Điều khiển nguồn (Start, Graceful Stop có `save-all flush`, Restart đếm ngược, Force Kill có xác nhận), theo dõi CPU/RAM/TPS/MSPT/người chơi online, Console lưu toàn bộ lịch sử bằng **SQLite FTS5** (cuộn ngược phân trang, lọc mức độ/phiên, tìm FTS/Regex, xuất `.txt`/`.log` dạng stream, dọn từng phiên cũ có xác nhận).
+   - **Thế giới & Báo cáo bất thường:** Quét dung lượng `.mca` và tốc độ tăng từng chiều không gian mỗi 15 phút, dòng sự kiện người chơi/chunk/mạng, biểu đồ 1h/24h và tự động xuất báo cáo bất thường định kỳ 1 giờ (`.md`/`.txt`).
+   - **Người chơi & Sao lưu nóng:** Quản lý online/Whitelist/OP/Ban/IP-Ban; tạo **Hot Backup** nguyên tử (`save-off` → `save-all flush` → nén ZIP → luôn `save-on` kể cả khi lỗi) kèm xoay vòng và khôi phục an toàn (giữ bản `*.before-restore-*`).
+   - **Hiệu chỉnh, Tối ưu & Hướng dẫn:** Chỉnh `server.properties` (4 nhóm có giải thích tiếng Việt), `ServerCore`, `ModernFix`, `FTB Chunks` (giới hạn force-load cá nhân/team & chế độ offline), cờ cứu hộ `Forge`, trình sửa tệp `.toml`/`.json`/`.js`/`.properties` có kiểm tra cú pháp và tạo `.bak`, Config Linter chấm điểm cấu hình, bật/tắt mod, cập nhật gói bảo toàn `world/`, Watchdog chống crash loop, lịch restart tự động, chống Sleep, tùy chọn tự chạy cùng Windows và **Cẩm nang tích hợp** (mẫu cấu hình VPS tự điền IP Tailscale & 5 quy trình xử lý sự cố).
+
+**Lưu ý tài khoản:** Mặc định bật xác thực Minecraft (`online-mode=true`). Chỉ tắt xác thực khi cả nhóm dùng LAN hoặc VPN riêng đáng tin cậy (như Tailscale); hồ sơ ngoại tuyến của CiscoLauncher cần chế độ này, nhưng người khác có thể giả tên và việc đổi chế độ có thể làm thay đổi UUID nhân vật.
 
 ### 📥 Cách Cài Nhanh (Khuyên Dùng)
 1. Tải **`CiscoLauncher.exe`** tại trang [**Releases mới nhất (V3.1.5)**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest).

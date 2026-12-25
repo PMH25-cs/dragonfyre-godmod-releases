@@ -23,7 +23,7 @@
   <img src="https://img.shields.io/badge/Forge-47.4.29-1f3a60?style=flat-square" alt="Forge 47.4.29" />
   <img src="https://img.shields.io/badge/Mods-353_JARs-7c3aed?style=flat-square" alt="353 Mods" />
   <img src="https://img.shields.io/badge/Vietnamese_i18n-54,433_Strings_(228_Mods)-e11d48?style=flat-square" alt="Vietnamese Localization" />
-  <img src="https://img.shields.io/badge/Launcher-CiscoLauncher_v1.9.3-0ea5e9?style=flat-square" alt="CiscoLauncher v1.9.3" />
+  <img src="https://img.shields.io/badge/Launcher-CiscoLauncher_v1.10.0-0ea5e9?style=flat-square" alt="CiscoLauncher v1.10.0" />
 </p>
 
 <p>
@@ -169,11 +169,25 @@ Balance tuning is only a small part of this project — just enough to smooth ou
 
 ## 🚀 CiscoLauncher & Installation
 
-To make jumping in effortless for everyone, the pack ships with a lightweight custom Windows launcher — **`CiscoLauncher.exe`** (v1.9.3, `21.47 MB`):
+The Windows build of **`CiscoLauncher.exe` v1.10.0** supports both players and dedicated servers.
 
 - **1-Click Install & Delta Updates:** Downloads the pack automatically, uses tiny **Delta Patches** (under 1 MB for minor updates instead of re-downloading 1.32 GB), verifies all pack files via **SHA-256**, and **always protects your `saves/` and personal settings**.
 - **5 Hardware Optimization Presets:** From *Ultra Low* (4 GB JVM, no shaders — smooth on 8 GB RAM laptops) all the way up to *Ultra Cinematic* (10 GB JVM + Complementary Ultra).
 - **Interactive 3D Mascot Assistant:** 18 built-in models (6 YSM Anime · 5 Modpack Bosses · 7 Classics) plus support for your own custom *Yes Steve Model* folder.
+
+### Server-Only Mode & Control Panel on Windows
+
+Starting with **CiscoLauncher v1.10.0**, the single `CiscoLauncher.exe` binary includes a dedicated **Server-Only mode** (`server_only`) with a lightweight management UI (zero 3D client VFX) and a one-click toggle back to the game launcher:
+
+1. **6-Step Validated Setup Wizard:** Picks a separate server folder (isolated from the client), checks free disk space (15 GB minimum / 25 GB recommended), RAM/CPU, and Java 17 x64; installs only the **312 server mod JARs** (excluding `assets/`, `resourcepacks/`, `shaderpacks/`, `xaero/`, `fancymenu/`, and 41 client-only mods, with *Yes Steve Model* sync off by default); requires explicit [Minecraft EULA](https://aka.ms/MinecraftEULA) acceptance, a choice of 3 server presets (*Economy*, *Balanced Co-op*, *Max Performance*), and a single backup owner (preventing *Daemon Hot Backup* vs *FTB Backups 2* conflicts); probes Tailscale IP, TCP port, and Windows Firewall (read-only); and runs first-boot verification through *Sinytra Connector* remap (`PREPARING_CONNECTOR` → `Done`).
+2. **Detached `--server-daemon` Process:** Closing the launcher UI leaves the daemon and server JVM running; reopening automatically reattaches. The control API binds strictly to `127.0.0.1` with a per-session 32-byte random bearer token kept in Python; optional Tailscale remote management stays off by default and binds only to the host's verified Tailscale IP with a separate password (12+ chars). The launcher never alters firewall or router rules automatically.
+3. **7-Tab Server Control Panel:**
+   - **Overview & Unlimited Console:** Power controls (Start, Graceful Stop with `save-all flush`, countdown Restart, confirmed Force Kill), live CPU/RAM/TPS/MSPT/online metrics, and an **SQLite FTS5** console archive with cursor scrollback, session/level filtering, FTS/Regex search, streaming `.txt`/`.log` export, and confirmed single-session cleanup.
+   - **World Activity & Hourly Anomaly Reports:** Periodic `.mca` dimension footprint scanning, player/chunk/network event feed, 1h/24h metric charts, and automated hourly `.md`/`.txt` anomaly reports.
+   - **Players & Atomic Hot Backups:** Manage online players, Whitelist, OP, Ban/IP-Ban; run atomic hot backups (`save-off` → `save-all flush` → ZIP → guaranteed `save-on` on error) with rotation and safe restore (retaining `*.before-restore-*`).
+   - **Tuning, Optimizer & In-App Playbook:** Visual `server.properties` editor, `ServerCore`, `ModernFix`, `FTB Chunks` (per-player/team force-load limits & offline mode), `Forge` entity recovery toggles, syntax-validated `.toml`/`.json`/`.js`/`.properties` file editor with `.bak` backups, 5-rule Config Linter, mod enable/disable, world-preserving pack updates, crash-loop watchdog, scheduled countdown restarts, sleep prevention, optional Windows autostart, and built-in Tailscale/VPS templates & troubleshooting guides.
+
+**Authentication note:** Minecraft authentication (`online-mode=true`) is enabled by default. Only enable offline mode on a trusted private LAN or VPN (such as Tailscale); CiscoLauncher offline profiles require it, though players can spoof names and toggling modes can alter player UUIDs.
 
 ### 📥 Quick Install (Recommended)
 1. Download **`CiscoLauncher.exe`** from the [**Latest Release (V3.1.5)**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest).

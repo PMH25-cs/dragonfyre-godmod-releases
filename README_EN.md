@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero_banner.jpg" alt="Cisco DragonFyre GodMod V3.1.5 Banner" width="100%" />
+<img src="./assets/hero_banner.jpg" alt="Cisco DragonFyre GodMod V3.2 Banner" width="100%" />
 
 # 🐉 Cisco DragonFyre GodMod
 
@@ -17,13 +17,13 @@
 
 <p>
   <a href="https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest">
-    <img src="https://img.shields.io/badge/Release-V3.1.5_Latest-d4a24c?style=flat-square&logo=github&logoColor=white" alt="Version V3.1.5" />
+    <img src="https://img.shields.io/badge/Release-V3.2_Latest-d4a24c?style=flat-square&logo=github&logoColor=white" alt="Version V3.2" />
   </a>
   <img src="https://img.shields.io/badge/Minecraft-1.20.1-52a535?style=flat-square&logo=minecraft&logoColor=white" alt="Minecraft 1.20.1" />
   <img src="https://img.shields.io/badge/Forge-47.4.29-1f3a60?style=flat-square" alt="Forge 47.4.29" />
   <img src="https://img.shields.io/badge/Mods-353_JARs-7c3aed?style=flat-square" alt="353 Mods" />
   <img src="https://img.shields.io/badge/Vietnamese_i18n-54,433_Strings_(228_Mods)-e11d48?style=flat-square" alt="Vietnamese Localization" />
-  <img src="https://img.shields.io/badge/Launcher-CiscoLauncher_v1.10.0-0ea5e9?style=flat-square" alt="CiscoLauncher v1.10.0" />
+  <img src="https://img.shields.io/badge/Launcher-CiscoLauncher_v1.11.0-0ea5e9?style=flat-square" alt="CiscoLauncher v1.11.0" />
 </p>
 
 <p>
@@ -84,10 +84,10 @@ So I started tinkering bit by bit around three simple, friendly goals:
 
 The biggest labor of love in this reconfig is making Dragonfyre **genuinely approachable without losing its identity**:
 
-- **Careful Vietnamese Localization (`ZZZ_CiscoRPG_ViVN` — 54,433 strings across 228 mod namespaces):**
+- **Careful Vietnamese Localization (`ZZZ_CiscoRPG_ViVN` — 54,433 strings across 228 mod namespaces, strictly clean EN/VI-only custom packs):**
   - **Original English item, block, and mob names are intentionally kept intact** so searching recipes in **EMI / JEI** or looking up mod wikis stays 100% effortless.
-  - Descriptions, RPG attributes, status effects, advancements, and all **22 FTB Quests chapters** are thoughtfully written in natural, consistent Vietnamese.
-- **3 Bilingual Patchouli Guidebooks** (`starter_guide`, `master_guide`, `cisco_encyclopedia`): Covering everything from beginner basics to Apotheosis reforging, boss strategies, and spoiler-gated endgame secrets that unlock organically as you progress.
+  - Descriptions, RPG attributes, status effects, advancements, and all **22 FTB Quests chapters** are thoughtfully written in natural, consistent Vietnamese, continuously validated by **14 automated `loc_lint.py` gates (`0` errors)**.
+- **All 9 Patchouli Books + 3 Mod Guidebooks Overhauled:** Includes 3 bilingual custom guidebooks (`starter_guide`, `master_guide`, `cisco_encyclopedia` with 100% EN/VI entry and page-count parity), 6 mod Patchouli books (*Apotheosis*, *Simply Swords*, *Iron's Spellbooks*, *L2Hostility*, *BetterEnd*, *Enigmatic Legacy*), and 3 non-Patchouli books (*Ice & Fire Bestiary*, *Alex's Caves*, *Alex's Mobs*) — measured against exact 1.20.1 Vanilla Mojangles glyph widths for **0 overflowing pages, 0 clipped titles, and 0 glued punctuation**.
 - **Instant In-Game Lookup Commands (no OP needed):**
   - `/tra <keyword>` (also `/wiki`, `/hieuung`): Look up status effects, L2Hostility traits, boss summons, builds, and mechanics right in chat.
   - `/dame` & `/chiso`: Accurate breakdown of your true combat damage (Apothic Overcrit, armor/toughness penetration, magic scaling).
@@ -121,17 +121,17 @@ flowchart LR
   - Rewards **Godslayer's Will Lv. V**, two curse-free ultimate gear kits, and **Player-Scoped Unsealing** (unlocking previously sealed powerhouse items once you prove your mastery).
 - **Expanded Quests & Godslayer System:** Updated **22 FTB Quests chapters** adding missing major bosses and late-game trials, paired with the active **Godslayer's Will (*Ý Chỉ Thần Quyền* Lv. 0→V)** featuring **3 switchable Covenant paths** (*Worldbreaker / Astral / Aegis*), custom HUD, and keybind (`/thanquyen` or `/godskill`).
 
-### ⚔️ New Weapons & The 5 Celestial Relics (V3.1 – V3.1.2 Highlight)
+### ⚔️ New Weapons & The 5 Celestial Relics (Full 3D & OpenGL VFX Overhaul in V3.2)
 
-For players who love chasing iconic endgame gear, this reconfig adds a two-tier progression: **13 Boss-Forged Awakened Weapons** (pre-forged with 4 sockets) upgrading through two new special materials — **Frigidium Block** and **Celestial Sovereign Ingot** — into **5 Celestial Relics**, each with a **completely unique ultimate skill**, tough survival mastery requirements, and custom visuals:
+For players who love chasing iconic endgame gear, this reconfig adds a two-tier progression: **13 Boss-Forged Awakened Weapons** (pre-forged with 4 sockets) upgrading through two new special materials — **Frigidium Block** and **Celestial Sovereign Ingot** — into **5 Celestial Relics**. In **V3.2**, all **4 remaining Celestial Relics** have been upgraded to **sculpted 3D JSON models (`40–46` elements) + animated HD `.mcmeta` energy textures + non-pixel 3D OpenGL held auras & skill VFX (`dragonfyre_astral` v6.0.0) + 12 bespoke `.ogg` audio cues**, matching *Astral Horizon Bow*:
 
 | Celestial Relic | Survival Mastery Requirements | Signature Ultimate & Identity |
 | :--- | :--- | :--- |
 | **🏹 Astral Horizon Bow**<br/>*From Awakened Rainfall Serenity* | HP ≥ `500` · Full 4pc **Fallen Hero+** · PST `110/110` | **Cosmic Downfall** *(0 HP Cost · Any Altitude · Zero Self-Damage · 120s CD)* — Powered by a custom Java 3D renderer (`dragonfyre_astral`) featuring a **7-color pastel aura ribbon**, dual horizontal magic circles, **laser-straight zero-gravity arrows**, and 3 homing star orbs that freeze targets or burst into pastel shockwaves. 24 Star-Arrows plunge first to **pin every hit foe motionless in place** (even mid-air), then the **Celestial Spear** locks on and executes them through boss anti-shock caps; ground casts carve a **Lunar Stone crater** (safe for players & pets) that transforms into a **permanent Hallowed Ground** soaring skyward! |
-| **🔥 Solaris Cataclysm Blade**<br/>*From Awakened Solaris* | HP ≥ `550` · Full 4pc **Fell King+** · PST `110/110` · Defeated **Ignis** | **Crimson Solar Lotus** *(20% Max HP · 90s CD)* — Spins 6 orbital magma blades that strip absorption shields and shred armor before detonating in a **Supernova Implosion**, granting a massive barrier + Resistance III. |
-| **🩸 Abyssal Eclipse Scythe**<br/>*From Awakened Keres* | HP ≥ `520` · Full 4pc **Fallen Hero+** · PST `110/110` · `20+` unique bosses slain | **Blood-Moon Severance** *(30% Current HP · 100s CD)* — Tethers up to 8 foes with crimson soul chains, blocks healing, siphons life, and snaps the chains to execute weakened non-Trial-5 foes below 30% HP; includes **Void Aegis** anti-oneshot protection. |
-| **⚡ Tempest Sovereign Halberd**<br/>*From Awakened Ceraunus* | HP ≥ `500` · Full 4pc **Sylvi / Bjorn+** · PST `110/110` · Crit Chance ≥ `100%` | **Ninefold Sky Judgment** *(20% Max HP · 95s CD)* — Invulnerable phantom lightning blink across up to 6 targets, slamming home to raise a **Geodesic Magnetic Thunder Dome** (2.5s hard root) followed by an **Orbital Railgun** strike. |
-| **⏳ Chronos Eternity Staff**<br/>*From Awakened Blood Staff* | HP ≥ `500` · Full 4pc **Ascended Hero+** · PST `110/110` · Max Mana ≥ `800` | **Causality Reversal** *(25% Max HP + 50% Mana · 120s CD)* — **3.5s absolute Time-Stop** freezing bosses and mid-air projectiles while recording 100% of damage dealt, shattering time for 150% echoed burst and rewinding the caster back to 100% HP & Mana. |
+| **🔥 Solaris Cataclysm Blade**<br/>*From Awakened Solaris* | HP ≥ `550` · Full 4pc **Fell King+** · PST `110/110` · Defeated **Ignis** | **Crimson Solar Lotus** *(46-element 3D model · OpenGL VFX & custom audio · 20% Max HP · 90s CD)* — Spins 6 orbital magma blades that strip absorption shields and shred armor before detonating in a **Supernova Implosion**, granting a massive barrier + Resistance III, with a held solar aura reacting to Absorption. |
+| **🩸 Abyssal Eclipse Scythe**<br/>*From Awakened Keres* | HP ≥ `520` · Full 4pc **Fallen Hero+** · PST `110/110` · `20+` unique bosses slain | **Blood-Moon Severance** *(44-element 3D model · OpenGL VFX & custom audio · 30% Current HP · 100s CD)* — Tethers up to 8 foes with crimson soul chains, blocks healing, siphons life, and snaps the chains to execute weakened non-Trial-5 foes below 30% HP; features a Soul-stack reactive aura and **Void Aegis** anti-oneshot protection. |
+| **⚡ Tempest Sovereign Halberd**<br/>*From Awakened Ceraunus* | HP ≥ `500` · Full 4pc **Sylvi / Bjorn+** · PST `110/110` · Crit Chance ≥ `100%` | **Ninefold Sky Judgment** *(40-element 3D model · OpenGL VFX & custom audio · 20% Max HP · 95s CD)* — Invulnerable phantom lightning blink across up to 6 targets, slamming home to raise a **Geodesic Magnetic Thunder Dome** (2.5s hard root) followed by an **Orbital Railgun** strike, paired with a *Storm Surge* lightning aura. |
+| **⏳ Chronos Eternity Staff**<br/>*From Awakened Blood Staff* | HP ≥ `500` · Full 4pc **Ascended Hero+** · PST `110/110` · Max Mana ≥ `800` | **Causality Reversal** *(46-element 3D model · OpenGL VFX & custom audio · 25% Max HP + 50% Mana · 120s CD)* — **3.5s absolute Time-Stop** freezing bosses and mid-air projectiles while recording 100% of damage dealt, shattering time for 150% echoed burst and rewinding the caster back to 100% HP & Mana, with a *Temporal Tempo* halo. |
 
 <details>
 <summary>📐 View <code>Celestial Sovereign Ingot</code> recipe & all 13 Boss-Forged Awakened Weapons</summary>
@@ -161,44 +161,44 @@ For players who love chasing iconic endgame gear, this reconfig adds a two-tier 
 
 Balance tuning is only a small part of this project — just enough to smooth out sharp edges and squash frustrating bugs while keeping the thrill of progression alive:
 
-- **Squashing frustrating technical bugs:** Fixed **Curios + Apotheosis affix/gem stats failing to sync on world login**, fixed storage search across *Tom's Simple Storage*, *Quark*, *Sophisticated*, and *EMI* key-stealing (with accent-insensitive Vietnamese search), capped incoming damage reflection so players don't accidentally one-shot themselves, restored lava vision, fixed *Dementor* edge cases, cleaned orphaned status effects (`dragonfyre_effect_fix`), and added smart caches for EMI/JEI tooltips and Passive Skill Tree performance.
-- **Fairer late-game combat:** Added a **3-tier non-boss hostility cap** (keeping 110+ World Bosses untouched while capping regular/elite mob levels & traits, plus 30%/50% per-hit damage caps for `Fallen+` armor even when sealed), raised the **`Infinity Glove` limit to 2**, capped *L2Hostility Adaptive* at **5 stacks** with timed decay, and added **Boss Combat Overhaul v1** for *Descended Cisco* & *Pantheon IV* with readable heavy-attack telegraphs, Combat Roll & Totem respect, and zero unfair armor durability shredding.
+- **Squashing frustrating technical bugs & mod conflicts (V3.2):** Fixed **Curios + Apotheosis affix/gem stats failing to sync on world login**, fixed storage search across *Tom's Simple Storage*, *Quark*, *Sophisticated*, and *EMI* key-stealing (with accent-insensitive Vietnamese search), fixed unregistered chest loot entries (`0` parse errors), silenced 15 overridden Apoli power errors/warnings, neutralized 2 broken recipes, added common Mixin compatibility for `mob_weapon_api` × *Cataclysm 3.31*, restored ModernFix × AllTheLeaks `ResourceLocationDedupe`, capped incoming damage reflection, restored lava vision, and cleaned orphaned status effects (`dragonfyre_effect_fix`).
+- **Fairer late-game combat:** Added a **3-tier non-boss hostility cap** (keeping 110+ World Bosses untouched while capping regular/elite mob levels & traits, plus 30%/50% per-hit damage caps for `Fallen+` armor even when sealed), raised the **`Infinity Glove` limit to 2**, capped *L2Hostility Adaptive* at **5 stacks** with timed decay, and expanded **Boss Combat Overhaul v2** across **9 Tier 4–5 bosses** (*Descended Cisco*, *The Fell King*, *Ignis*, *The Leviathan*, *Maledictus*, *Ancient Remnant*, *Ender Guardian*, *The Obliterator*, *Fractured Apostle*) with client-side 2-layer telegraph rings & HUD status pill, 2-way anti-stun-lock, 48m Gateway multi-boss heavy arbitration, Combat Roll & Totem respect, zero armor durability shredding, plus *Ignis* trait caps and *Fractured Apostle* Tier 4 HP scaling.
 - **Cleaner rewards & magic synergy:** Structured **116 bosses across 5 tiers** with First-Kill bonuses, cleaned endgame boss gear out of regular dungeon chests so boss kills feel truly rewarding, and linked **Ars Nouveau × Iron's Spellbooks** via *Archmage Resonance*.
 
 ---
 
 ## 🚀 CiscoLauncher & Installation
 
-The Windows build of **`CiscoLauncher.exe` v1.10.0** supports both players and dedicated servers.
+The Windows build of **`CiscoLauncher.exe` v1.11.0** supports both players and dedicated servers.
 
-- **1-Click Install & Delta Updates:** Downloads the pack automatically, uses tiny **Delta Patches** (under 1 MB for minor updates instead of re-downloading 1.32 GB), verifies all pack files via **SHA-256**, and **always protects your `saves/` and personal settings**.
-- **5 Hardware Optimization Presets:** From *Ultra Low* (4 GB JVM, no shaders — smooth on 8 GB RAM laptops) all the way up to *Ultra Cinematic* (10 GB JVM + Complementary Ultra).
+- **1-Click Install, Auto World Backups & Safe Delta Updates:** Downloads the pack automatically, applies tiny **Delta Patches** verified by **SHA-256**, automatically backs up `saves/` before updating (up to 3 rotating archives with `level.dat` SHA-256 check) plus non-clobber restore, and checks Server–Client BCC version mismatches with **IPv6** support before Quick Join.
+- **5 Hardware Optimization Presets & 1-Click Crash Doctor:** From *Ultra Low* (4 GB JVM, static title backdrop, no shaders — smooth on 8 GB RAM laptops) all the way up to *Ultra Cinematic* (10 GB JVM + Complementary Ultra). Rotates the last 5 session logs, diagnoses crashes automatically, and exports a 1-click PII-scrubbed diagnostic `.txt` report.
 - **Interactive 3D Mascot Assistant:** 18 built-in models (6 YSM Anime · 5 Modpack Bosses · 7 Classics) plus support for your own custom *Yes Steve Model* folder.
 
 ### Server-Only Mode & Control Panel on Windows
 
-Starting with **CiscoLauncher v1.10.0**, the single `CiscoLauncher.exe` binary includes a dedicated **Server-Only mode** (`server_only`) with a lightweight management UI (zero 3D client VFX) and a one-click toggle back to the game launcher:
+Starting with **CiscoLauncher v1.10.0** (and further expanded in **v1.11.0**), the single `CiscoLauncher.exe` binary includes a dedicated **Server-Only mode** (`server_only`) with a lightweight management UI (zero 3D client VFX) and a one-click toggle back to the game launcher:
 
 1. **6-Step Validated Setup Wizard:** Picks a separate server folder (isolated from the client), checks free disk space (15 GB minimum / 25 GB recommended), RAM/CPU, and Java 17 x64; installs only the **312 server mod JARs** (excluding `assets/`, `resourcepacks/`, `shaderpacks/`, `xaero/`, `fancymenu/`, and 41 client-only mods, with *Yes Steve Model* sync off by default); requires explicit [Minecraft EULA](https://aka.ms/MinecraftEULA) acceptance, a choice of 3 server presets (*Economy*, *Balanced Co-op*, *Max Performance*), and a single backup owner (preventing *Daemon Hot Backup* vs *FTB Backups 2* conflicts); probes Tailscale IP, TCP port, and Windows Firewall (read-only); and runs first-boot verification through *Sinytra Connector* remap (`PREPARING_CONNECTOR` → `Done`).
 2. **Detached `--server-daemon` Process:** Closing the launcher UI leaves the daemon and server JVM running; reopening automatically reattaches. The control API binds strictly to `127.0.0.1` with a per-session 32-byte random bearer token kept in Python; optional Tailscale remote management stays off by default and binds only to the host's verified Tailscale IP with a separate password (12+ chars). The launcher never alters firewall or router rules automatically.
 3. **7-Tab Server Control Panel:**
    - **Overview & Unlimited Console:** Power controls (Start, Graceful Stop with `save-all flush`, countdown Restart, confirmed Force Kill), live CPU/RAM/TPS/MSPT/online metrics, and an **SQLite FTS5** console archive with cursor scrollback, session/level filtering, FTS/Regex search, streaming `.txt`/`.log` export, and confirmed single-session cleanup.
-   - **World Activity & Hourly Anomaly Reports:** Periodic `.mca` dimension footprint scanning, player/chunk/network event feed, 1h/24h metric charts, and automated hourly `.md`/`.txt` anomaly reports.
+   - **World Activity & Hourly Anomaly Reports:** Periodic `.mca` dimension footprint scanning, player/chunk/network event feed with **99.6%+** modded death cause parsing, 1h/24h metric charts, and automated hourly `.md`/`.txt` anomaly reports.
    - **Players & Atomic Hot Backups:** Manage online players, Whitelist, OP, Ban/IP-Ban; run atomic hot backups (`save-off` → `save-all flush` → ZIP → guaranteed `save-on` on error) with rotation and safe restore (retaining `*.before-restore-*`).
-   - **Tuning, Optimizer & In-App Playbook:** Visual `server.properties` editor, `ServerCore`, `ModernFix`, `FTB Chunks` (per-player/team force-load limits & offline mode), `Forge` entity recovery toggles, syntax-validated `.toml`/`.json`/`.js`/`.properties` file editor with `.bak` backups, 5-rule Config Linter, mod enable/disable, world-preserving pack updates, crash-loop watchdog, scheduled countdown restarts, sleep prevention, optional Windows autostart, and built-in Tailscale/VPS templates & troubleshooting guides.
+   - **Tuning, Optimizer & In-App Playbook:** Visual `server.properties` editor, per-stanza **ServerCore** controls (`dynamic-settings` & 5 optimization toggles with YAML validation + `.bak`), `ModernFix`, `FTB Chunks` (per-player/team force-load limits & offline mode), `Forge` entity recovery toggles, syntax-validated `.toml`/`.json`/`.js`/`.properties` file editor with `.bak` backups, 5-rule Config Linter, mod enable/disable, world-preserving pack updates, crash-loop watchdog, scheduled countdown restarts, sleep prevention, optional Windows autostart, and built-in Tailscale/VPS templates & troubleshooting guides.
 
 **Authentication note:** Minecraft authentication (`online-mode=true`) is enabled by default. Only enable offline mode on a trusted private LAN or VPN (such as Tailscale); CiscoLauncher offline profiles require it, though players can spoof names and toggling modes can alter player UUIDs.
 
 ### 📥 Quick Install (Recommended)
-1. Download **`CiscoLauncher.exe`** from the [**Latest Release (V3.1.5)**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest).
+1. Download **`CiscoLauncher.exe`** from the [**Latest Release (V3.2)**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest).
 2. Place it in a clean folder (e.g. `D:\DragonFyre GodMod\`) and launch it.
 3. Let it install/verify files automatically, pick the **Optimization Preset** matching your PC, enter your player name, and hit **Play**!
 
 <details>
 <summary>📦 Manual downloads, hardware presets & technical summary</summary>
 
-- **Current Version:** `V3.1.5` · Minecraft `1.20.1` · Forge `47.4.29` · `353` mod JARs (including 2 custom Java mods: `dragonfyre_astral` & `dragonfyre_effect_fix`) · `38` Strict Rhino ES5 KubeJS scripts (`4` startup / `22` server / `12` client).
-- **Manual ZIPs & Delta Patches (V2.6–V3.1.4 → V3.1.5):** [**GitHub Releases — Tag `v3.1.5`**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/tag/v3.1.5)
+- **Current Version:** `V3.2` · Minecraft `1.20.1` · Forge `47.4.29` · `353` mod JARs (including 2 custom Java mods: `dragonfyre_astral` v6.0.0 & `dragonfyre_effect_fix`) · `40` Strict Rhino ES5 KubeJS scripts (`5` startup / `22` server / `13` client).
+- **Manual ZIPs & Delta Patches (V2.6–V3.1.5 → V3.2):** [**GitHub Releases — Tag `v3.2`**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/tag/v3.2)
 
 | Optimization Preset | Recommended Hardware | JVM RAM | Render Distance |
 | :--- | :--- | :---: | :---: |

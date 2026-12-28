@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero_banner.jpg" alt="Cisco DragonFyre GodMod V3.1.5 Banner" width="100%" />
+<img src="./assets/hero_banner.jpg" alt="Cisco DragonFyre GodMod V3.2 Banner" width="100%" />
 
 # 🐉 Cisco DragonFyre GodMod
 
@@ -17,13 +17,13 @@
 
 <p>
   <a href="https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest">
-    <img src="https://img.shields.io/badge/Phiên_Bản-V3.1.5_Latest-d4a24c?style=flat-square&logo=github&logoColor=white" alt="Version V3.1.5" />
+    <img src="https://img.shields.io/badge/Phiên_Bản-V3.2_Latest-d4a24c?style=flat-square&logo=github&logoColor=white" alt="Version V3.2" />
   </a>
   <img src="https://img.shields.io/badge/Minecraft-1.20.1-52a535?style=flat-square&logo=minecraft&logoColor=white" alt="Minecraft 1.20.1" />
   <img src="https://img.shields.io/badge/Forge-47.4.29-1f3a60?style=flat-square" alt="Forge 47.4.29" />
   <img src="https://img.shields.io/badge/Mods-353_JARs-7c3aed?style=flat-square" alt="353 Mods" />
   <img src="https://img.shields.io/badge/Việt_Hóa-54.433_Chuỗi_(228_Mod)-e11d48?style=flat-square" alt="Vietnamese Localization" />
-  <img src="https://img.shields.io/badge/Launcher-CiscoLauncher_v1.10.0-0ea5e9?style=flat-square" alt="CiscoLauncher v1.10.0" />
+  <img src="https://img.shields.io/badge/Launcher-CiscoLauncher_v1.11.0-0ea5e9?style=flat-square" alt="CiscoLauncher v1.11.0" />
 </p>
 
 <p>
@@ -84,10 +84,10 @@ Thế nên mình mới mày mò sửa từng chút một theo đúng 3 mong mu�
 
 Đây là phần mình dành nhiều tâm huyết nhất trong toàn bộ dự án — không dịch máy thô cứng, không dịch bừa làm rối tên vật phẩm:
 
-- **Gói Việt hóa `ZZZ_CiscoRPG_ViVN` với 54.433 chuỗi dịch thuật phủ 228 namespace mod:**
+- **Gói Việt hóa `ZZZ_CiscoRPG_ViVN` với 54.433 chuỗi dịch thuật phủ 228 namespace mod (chỉ tối ưu gọn sạch `en_us` & `vi_vn`):**
   - **Giữ nguyên tên tiếng Anh gốc** của vật phẩm, khối và quái vật để bạn tìm công thức trên **EMI / JEI** hoặc tra wiki quốc tế lúc nào cũng chuẩn 100%.
-  - **Biên tập tiếng Việt tự nhiên, đồng nhất thuật ngữ** cho toàn bộ mô tả kỹ năng, hiệu ứng, thuộc tính RPG, thành tựu và **22 chương nhiệm vụ FTB Quests**.
-- **3 Bộ Sách Hướng Dẫn Patchouli Song Ngữ** (`starter_guide`, `master_guide`, `cisco_encyclopedia`): Đi từ vỡ lòng cho tân thủ đến bí kíp ngọc khảm, Reforge, giáp cuối game và cả những nhánh bí mật chỉ mở ra dần khi bạn đạt tiến trình tương ứng (giữ nguyên cảm giác bất ngờ khi khám phá!).
+  - **Biên tập tiếng Việt tự nhiên, đồng nhất thuật ngữ** cho toàn bộ mô tả kỹ năng, hiệu ứng, thuộc tính RPG, thành tựu và **22 chương nhiệm vụ FTB Quests**; kiểm định tự động qua **14 cổng `loc_lint.py` (`0` lỗi)**.
+- **Đại tu toàn bộ 9 bộ sách Patchouli & 3 bộ sách mod riêng:** Gồm 3 sách song ngữ tự biên soạn (`starter_guide`, `master_guide`, `cisco_encyclopedia` khớp 100% số mục và số trang Anh–Việt), 6 sách Patchouli của mod (*Apotheosis*, *Simply Swords*, *Iron's Spellbooks*, *L2Hostility*, *BetterEnd*, *Enigmatic Legacy*) và 3 sách riêng (*Ice & Fire Bestiary*, *Alex's Caves*, *Alex's Mobs*) — đo chuẩn theo độ rộng ký tự phông Mojangles 1.20.1, **0 trang tràn khung, 0 tiêu đề bị cắt, 0 lỗi dính chữ**.
 - **Tra cứu ngay trong khung chat — Không cần rời game:**
   - `/tra <từ khóa>` (hoặc `/wiki`, `/hieuung`): Tra tức thì ý nghĩa hiệu ứng, *L2Hostility Traits*, cách triệu hồi Boss, 5 hướng build...
   - `/dame` & `/chiso`: Xem chi tiết sức đánh thực tế (tính đủ Overcrit, xuyên giáp, phép thuật).
@@ -121,17 +121,17 @@ flowchart LR
   - Mở khóa **Ý Chỉ Thần Quyền Cấp V**, 2 bộ trang bị tối thượng không hiệu ứng bất lợi và **Cơ chế Giải Ấn** (tự mở khóa lại các vật phẩm bị phong ấn theo tiến trình từng người chơi).
 - **Mở rộng Nhiệm Vụ & Kỹ Năng Hóa Thần:** Cập nhật **22 chương FTB Quests** bổ sung các Boss lớn còn thiếu & chuỗi khảo nghiệm cuối game, kèm hệ thống kỹ năng chủ động **Ý Chỉ Thần Quyền (Cấp 0 → V)** với **3 Con Đường Thần Ước** đổi linh hoạt (*Phá Giới / Tinh Tú / Thánh Thuẫn*), HUD riêng và phím tắt nhanh (`/thanquyen`).
 
-### ⚔️ Vũ Khí Mới & Bộ 5 Thần Khí Tối Thượng (Tâm Điểm V3.1 – V3.1.2)
+### ⚔️ Vũ Khí Mới & Bộ 5 Thần Khí Tối Thượng (Đồng Bộ 3D & OpenGL VFX ở V3.2)
 
-Để người chơi có thêm mục tiêu săn tìm thú vị, mình bổ sung lộ trình nâng cấp 2 tầng: từ **13 Vũ Khí Thức Tỉnh (*Awakened Weapons* · sẵn 4 Sockets)** rèn từ nguyên liệu Boss, tiến tới rèn **Khối Frigidium** + vật phẩm đặc biệt **Celestial Sovereign Ingot** để đúc nên **5 Thần Khí Tối Thượng** — mỗi cây có **một chiêu thức và bản sắc hiệu ứng hoàn toàn riêng biệt** cùng điều kiện sở hữu cực khó ở chế độ Sinh Tồn:
+Để người chơi có thêm mục tiêu săn tìm thú vị, mình bổ sung lộ trình nâng cấp 2 tầng: từ **13 Vũ Khí Thức Tỉnh (*Awakened Weapons* · sẵn 4 Sockets)** rèn từ nguyên liệu Boss, tiến tới rèn **Khối Frigidium** + vật phẩm đặc biệt **Celestial Sovereign Ingot** để đúc nên **5 Thần Khí Tối Thượng**. Từ **V3.2**, cả **4 Thần Khí còn lại** cũng đã được nâng lên **mô hình 3D chạm khắc chi tiết (`40–46` khối) + vân bề mặt HD động + hào quang & tuyệt kỹ 3D OpenGL không pixel (`dragonfyre_astral` v6.0.0) + 12 âm thanh `.ogg` riêng** ngang hàng *Astral Horizon Bow*:
 
 | Thần Khí Mới | Điều Kiện Sở Hữu | Chiêu Thức & Điểm Thú Vị Riêng |
 | :--- | :--- | :--- |
 | **🏹 Astral Horizon Bow**<br/>*Nâng từ Awakened Rainfall Serenity* | HP ≥ `500` · Full 4 món **Fallen Hero+** · PST `110/110` | **Vũ Trụ Vẫn Lạc** *(Không tốn HP · Mọi độ cao · 0 tự sát thương · CD 120s)* — Dựng bằng mod Java renderer riêng (`dragonfyre_astral`) với **hào quang dải chuyển Pastel 7 màu**, vòng phép ngang 2 tầng, mũi tên **bay thẳng tắp không rơi trọng lực** & 3 quả cầu tinh tú lao nổ đóng băng/tỏa khí Pastel. 24 Mũi Tên Tinh Tú giáng trước **ghim bất động mục tiêu tại đúng vị trí 3D** (kể cả trên không), sau đó **Trường Thương Tinh Tú** khóa mục tiêu và giáng kết liễu xuyên chống sốc Boss; trên mặt đất đào hố **Đá Mặt Trăng** (không gây hại người chơi/thú nuôi) rồi hóa thành **vùng Đất Thánh vĩnh viễn** vươn cao mờ dần lên bầu trời! |
-| **🔥 Solaris Cataclysm Blade**<br/>*Nâng từ Awakened Solaris* | HP ≥ `550` · Full 4 món **Fell King+** · PST `110/110` · Đã hạ **Ignis** | **Hồng Liên Thái Dương** *(Hiến tế 20% HP · CD 90s)* — Xoay 6 cánh quạt dung nham xóa khiên & xé giáp địch rồi kích nổ **Siêu Tân Tinh**, tự nhận khiên lớn + Kháng Chịu III. |
-| **🩸 Abyssal Eclipse Scythe**<br/>*Nâng từ Awakened Keres* | HP ≥ `520` · Full 4 món **Fallen Hero+** · PST `110/110` · Hạ ≥ `20` loại Boss | **Huyết Nguyệt Đoạn Hồn** *(Hiến tế 30% HP hiện tại · CD 100s)* — Phóng xích huyết trói tối đa 8 mục tiêu, khóa hồi máu, kéo hút sinh lực rồi giật đứt hành quyết kẻ địch dưới 30% HP; có nội tại **Hộ Thân Hư Không** chống chết sốc. |
-| **⚡ Tempest Sovereign Halberd**<br/>*Nâng từ Awakened Ceraunus* | HP ≥ `500` · Full 4 món **Sylvi / Bjorn+** · PST `110/110` · Chí mạng ≥ `100%` | **Thiên Phạt Cửu Lôi** *(Hiến tế 20% HP · CD 95s)* — Hóa ảnh lôi bất tử chớp nháy qua 6 mục tiêu, dựng **Lồng Điện Từ Geodesic** trói thần 2.5s rồi giáng **Pháo Thiên Đỉnh** chấn động trời đất. |
-| **⏳ Chronos Eternity Staff**<br/>*Nâng từ Awakened Blood Staff* | HP ≥ `500` · Full 4 món **Ascended Hero+** · PST `110/110` · Mana ≥ `800` | **Nghịch Chuyển Nhân Quả** *(Hiến tế 25% HP + 50% Mana · CD 120s)* — **Ngưng đọng thời gian 3.5s** toàn bộ địch & đạn bay, ghi nhớ 100% sát thương rồi kích nổ vang vọng 150% đồng thời phục hồi 100% Máu + Mana cho bản thân. |
+| **🔥 Solaris Cataclysm Blade**<br/>*Nâng từ Awakened Solaris* | HP ≥ `550` · Full 4 món **Fell King+** · PST `110/110` · Đã hạ **Ignis** | **Hồng Liên Thái Dương** *(Mô hình 3D 46 khối · VFX OpenGL & âm thanh riêng · Hiến tế 20% HP · CD 90s)* — Xoay 6 cánh quạt dung nham xóa khiên & xé giáp địch rồi kích nổ **Siêu Tân Tinh**, tự nhận khiên lớn + Kháng Chịu III, kèm hào quang cầm tay phản ứng theo Giáp Hấp Thụ. |
+| **🩸 Abyssal Eclipse Scythe**<br/>*Nâng từ Awakened Keres* | HP ≥ `520` · Full 4 món **Fallen Hero+** · PST `110/110` · Hạ ≥ `20` loại Boss | **Huyết Nguyệt Đoạn Hồn** *(Mô hình 3D 44 khối · VFX OpenGL & âm thanh riêng · Hiến tế 30% HP hiện tại · CD 100s)* — Phóng xích huyết trói tối đa 8 mục tiêu, khóa hồi máu, kéo hút sinh lực rồi giật đứt hành quyết kẻ địch dưới 30% HP; hào quang phản ứng theo số tầng Hồn cùng nội tại **Hộ Thân Hư Không** chống chết sốc. |
+| **⚡ Tempest Sovereign Halberd**<br/>*Nâng từ Awakened Ceraunus* | HP ≥ `500` · Full 4 món **Sylvi / Bjorn+** · PST `110/110` · Chí mạng ≥ `100%` | **Thiên Phạt Cửu Lôi** *(Mô hình 3D 40 khối · VFX OpenGL & âm thanh riêng · Hiến tế 20% HP · CD 95s)* — Hóa ảnh lôi bất tử chớp nháy qua 6 mục tiêu, dựng **Lồng Điện Từ Geodesic** trói thần 2,5s rồi giáng **Pháo Thiên Đỉnh** chấn động trời đất, kèm hào quang Sấm Sét theo trạng thái `Storm Surge`. |
+| **⏳ Chronos Eternity Staff**<br/>*Nâng từ Awakened Blood Staff* | HP ≥ `500` · Full 4 món **Ascended Hero+** · PST `110/110` · Mana ≥ `800` | **Nghịch Chuyển Nhân Quả** *(Mô hình 3D 46 khối · VFX OpenGL & âm thanh riêng · Hiến tế 25% HP + 50% Mana · CD 120s)* — **Ngưng đọng thời gian 3,5s** toàn bộ địch & đạn bay, ghi nhớ 100% sát thương rồi kích nổ vang vọng 150% đồng thời phục hồi 100% Máu + Mana cho bản thân, kèm vòng hào quang Thời Không. |
 
 <details>
 <summary>📐 Xem công thức rèn <code>Celestial Sovereign Ingot</code> & danh sách 13 Vũ Khí Thức Tỉnh</summary>
@@ -168,44 +168,44 @@ flowchart LR
 
 Cân bằng trong bản này **chỉ là một phần nhỏ** để chuyến phiêu lưu đỡ bị "tụt mood" bởi những lỗi vặt hay các bức tường vô lý, vẫn giữ nguyên độ thử thách hấp dẫn của bản gốc:
 
-- **Sửa các lỗi gây ức chế:** Khắc phục triệt để lỗi trang sức **Curios + Apotheosis không nhận chỉ số khi mới vào world**, sửa tìm kiếm trên Thiết Bị Đầu Cuối (*Tom's Simple Storage*), rương *Quark*, balo/rương *Sophisticated* & chặn EMI cướp phím (hỗ trợ tiếng Việt không dấu), chặn tình trạng **tự đánh tự chết do phản sát thương**, sửa lỗi tầm nhìn trong dung nham, vá *Dementor*, vá hiệu ứng tồn dư (`dragonfyre_effect_fix`) và tối ưu cache tìm kiếm kho đồ EMI/JEI & Passive Skill Tree.
-- **Làm mượt các trận chiến cuối game:** Áp **trần sức mạnh 3 tầng** cho quái thường và quái tinh anh (giữ nguyên quyền uy hơn 110 Boss lớn, thêm trần chống sốc 30%/50% cho giáp `Fallen+` xuyên phong ấn), nâng giới hạn đeo **`Infinity Glove` lên tối đa 2 chiếc** (`+10` ô Nhẫn, `+2` ô Bùa), áp trần *L2Hostility Adaptive* ở **5 cộng dồn**, và thêm **Boss Combat Overhaul v1** cho *Descended Cisco* & *Pantheon IV* (vòng cảnh báo rõ ràng, tôn trọng *Combat Roll* / *Totem*, không phá độ bền giáp).
+- **Sửa các lỗi gây ức chế & dọn xung đột mod (V3.2):** Khắc phục triệt để lỗi trang sức **Curios + Apotheosis không nhận chỉ số khi mới vào world**, sửa tìm kiếm trên Thiết Bị Đầu Cuối (*Tom's Simple Storage*), rương *Quark*, balo/rương *Sophisticated* & chặn EMI cướp phím (hỗ trợ tiếng Việt không dấu), vá lỗi rương loot chứa vật phẩm không đăng ký, chặn sạch 15 lỗi/cảnh báo nạp chồng Apoli, vá 2 công thức hỏng và tương thích `mob_weapon_api × Cataclysm 3.31`, khôi phục `ResourceLocationDedupe` giữa ModernFix & AllTheLeaks, chặn tình trạng **tự đánh tự chết do phản sát thương**, sửa lỗi tầm nhìn trong dung nham và dọn hiệu ứng tồn dư (`dragonfyre_effect_fix`).
+- **Làm mượt các trận chiến cuối game:** Áp **trần sức mạnh 3 tầng** cho quái thường và quái tinh anh (giữ nguyên quyền uy hơn 110 Boss lớn, thêm trần chống sốc 30%/50% cho giáp `Fallen+` xuyên phong ấn), nâng giới hạn đeo **`Infinity Glove` lên tối đa 2 chiếc** (`+10` ô Nhẫn, `+2` ô Bùa), áp trần *L2Hostility Adaptive* ở **5 cộng dồn**, và mở rộng **Boss Combat Overhaul v2** sang **9 Boss Đại Thảm Họa Tier 4–5** (*Descended Cisco*, *The Fell King*, *Ignis*, *The Leviathan*, *Maledictus*, *Ancient Remnant*, *Ender Guardian*, *The Obliterator*, *Fractured Apostle* — vòng cảnh báo 2 lớp & HUD phía máy khách, chống stun-lock 2 chiều, trọng tài đa Boss 48m trong Gateway, tôn trọng *Combat Roll* / *Totem*, không phá độ bền giáp, cân bằng lại *Ignis* & *Fractured Apostle*).
 - **Sắp xếp lại phần thưởng hợp lý hơn:** Phân **116 Boss** thành **5 Bậc**, thêm **Quà Hạ Lần Đầu**, làm sạch rương hầm ngục thường khỏi đồ cuối game để cảm giác săn Boss xứng đáng hơn, và kết nối cộng hưởng Pháp Sư giữa **Ars Nouveau × Iron's Spellbooks**.
 
 ---
 
 ## 🚀 CiscoLauncher & Hướng Dẫn Cài Đặt
 
-**`CiscoLauncher.exe` v1.10.0** trên Windows hỗ trợ cả máy chơi game và máy chạy server riêng.
+**`CiscoLauncher.exe` v1.11.0** trên Windows hỗ trợ cả máy chơi game và máy chạy server riêng.
 
-- **1-Click cài đặt & tự cập nhật thông minh:** Tự tải gói cài đặt, tự cập nhật bằng **Delta Patch** (gói vá nhẹ chỉ vài trăm KB–1 MB thay vì tải lại toàn bộ 1,32 GB), tự kiểm tra **SHA-256** cho toàn bộ tệp gói và **bảo vệ tuyệt đối thư mục `saves/` cùng cài đặt cá nhân**.
-- **5 Hồ sơ tối ưu sẵn cho mọi cấu hình máy:** Từ **Siêu Nhẹ** (`4 GB JVM`, không Shader cho laptop 8 GB RAM) → **Nhẹ** → **Cân Bằng** → **Cao** → **Tối Đa Ultra** (kèm 8 mức Shader).
+- **1-Click cài đặt, tự sao lưu thế giới & Delta Patch an toàn:** Tự tải gói cài đặt, tự cập nhật bằng **Delta Patch** (gói vá nhẹ thay vì tải lại toàn bộ gói), đối chiếu **SHA-256**, tự động sao lưu `saves/` trước mỗi lần cập nhật (giữ tối đa 3 bản) kèm khôi phục sang thư mục mới không ghi đè dữ liệu cũ, và kiểm tra đồng bộ phiên bản Server–Client (BCC) kèm hỗ trợ địa chỉ **IPv6**.
+- **5 Hồ sơ tối ưu sẵn & Crash Doctor 1-click:** Từ **Siêu Nhẹ** (`4 GB JVM`, nền chính tĩnh nhẹ, không Shader cho laptop 8 GB RAM) → **Nhẹ** → **Cân Bằng** → **Cao** → **Tối Đa Ultra** (kèm 8 mức Shader). Tự lưu 5 phiên nhật ký gần nhất, phân tích nguyên nhân crash tự động và xuất báo cáo chẩn đoán `.txt` đã ẩn thông tin cá nhân chỉ với 1 nút bấm.
 - **Trợ lý 3D Mascot vui mắt:** 18 model tích hợp sẵn (`6` Anime YSM · `5` Boss của modpack · `7` Classic) + hỗ trợ thêm model *Yes Steve Model* riêng của bạn.
 
 ### Chế độ Chỉ chạy Server & Bảng điều khiển trên Windows
 
-Từ **CiscoLauncher v1.10.0**, cùng một tệp `CiscoLauncher.exe` tích hợp thêm chế độ **Chỉ chạy server** (`server_only`) với giao diện quản trị tách riêng, bỏ qua toàn bộ hiệu ứng 3D client và có nút quay về launcher chơi game bất cứ lúc nào:
+Từ **CiscoLauncher v1.10.0** (và mở rộng tiếp ở **v1.11.0**), cùng một tệp `CiscoLauncher.exe` tích hợp thêm chế độ **Chỉ chạy server** (`server_only`) với giao diện quản trị tách riêng, bỏ qua toàn bộ hiệu ứng 3D client và có nút quay về launcher chơi game bất cứ lúc nào:
 
 1. **Thiết lập 6 bước có kiểm tra điều kiện:** Chọn thư mục server riêng (tách khỏi thư mục game client), kiểm tra dung lượng trống (tối thiểu 15 GB, khuyến nghị 25 GB), RAM/CPU và Java 17 x64; lọc gói server-only giữ đúng **312 mod server** (bỏ `assets/`, `resourcepacks/`, `shaderpacks/`, `xaero/`, `fancymenu/` và 41 mod client-only; tùy chọn đồng bộ model *Yes Steve Model* mặc định tắt); xác nhận [EULA Minecraft](https://aka.ms/MinecraftEULA), chọn 1 trong 3 hồ sơ hiệu năng (**Tiết kiệm**, **Cân bằng Co-op**, **Hiệu năng tối đa**) cùng cơ chế sao lưu duy nhất (tự tránh xung đột giữa *Daemon Hot Backup* và *FTB Backups 2*); kiểm tra IP Tailscale, cổng TCP và Firewall; chạy thử lần đầu chờ *Sinytra Connector* remap (`PREPARING_CONNECTOR`) đến khi Forge báo `Done`.
 2. **Đóng giao diện không tắt server (`--server-daemon`):** Daemon nền giữ trực tiếp `stdin/stdout/stderr` của JVM và tự nối lại khi mở lại `CiscoLauncher.exe`. API mặc định chỉ lắng nghe `127.0.0.1` với bearer token ngẫu nhiên 32 byte mỗi phiên (giữ hoàn toàn ở lớp Python); chế độ quản trị từ xa qua Tailscale mặc định tắt và chỉ chấp nhận đúng IP Tailscale của máy kèm mật khẩu riêng tối thiểu 12 ký tự. Launcher không tự mở Firewall hay thay đổi thiết lập router.
 3. **Bảng điều khiển 7 tab cho vận hành dài ngày:**
    - **Tổng quan & Console:** Điều khiển nguồn (Start, Graceful Stop có `save-all flush`, Restart đếm ngược, Force Kill có xác nhận), theo dõi CPU/RAM/TPS/MSPT/người chơi online, Console lưu toàn bộ lịch sử bằng **SQLite FTS5** (cuộn ngược phân trang, lọc mức độ/phiên, tìm FTS/Regex, xuất `.txt`/`.log` dạng stream, dọn từng phiên cũ có xác nhận).
-   - **Thế giới & Báo cáo bất thường:** Quét dung lượng `.mca` và tốc độ tăng từng chiều không gian mỗi 15 phút, dòng sự kiện người chơi/chunk/mạng, biểu đồ 1h/24h và tự động xuất báo cáo bất thường định kỳ 1 giờ (`.md`/`.txt`).
+   - **Thế giới & Báo cáo bất thường:** Quét dung lượng `.mca` và tốc độ tăng từng chiều không gian mỗi 15 phút, dòng sự kiện người chơi/chunk/mạng kèm bộ đọc nguyên nhân tử vong bao phủ **99,6%+** thông điệp mod, biểu đồ 1h/24h và tự động xuất báo cáo bất thường định kỳ 1 giờ (`.md`/`.txt`).
    - **Người chơi & Sao lưu nóng:** Quản lý online/Whitelist/OP/Ban/IP-Ban; tạo **Hot Backup** nguyên tử (`save-off` → `save-all flush` → nén ZIP → luôn `save-on` kể cả khi lỗi) kèm xoay vòng và khôi phục an toàn (giữ bản `*.before-restore-*`).
-   - **Hiệu chỉnh, Tối ưu & Hướng dẫn:** Chỉnh `server.properties` (4 nhóm có giải thích tiếng Việt), `ServerCore`, `ModernFix`, `FTB Chunks` (giới hạn force-load cá nhân/team & chế độ offline), cờ cứu hộ `Forge`, trình sửa tệp `.toml`/`.json`/`.js`/`.properties` có kiểm tra cú pháp và tạo `.bak`, Config Linter chấm điểm cấu hình, bật/tắt mod, cập nhật gói bảo toàn `world/`, Watchdog chống crash loop, lịch restart tự động, chống Sleep, tùy chọn tự chạy cùng Windows và **Cẩm nang tích hợp** (mẫu cấu hình VPS tự điền IP Tailscale & 5 quy trình xử lý sự cố).
+   - **Hiệu chỉnh, Tối ưu & Hướng dẫn:** Chỉnh `server.properties` (4 nhóm có giải thích tiếng Việt), **ServerCore** chi tiết từng mục (`dynamic-settings` & 5 tùy chọn tối ưu chuẩn YAML kèm `.bak`), `ModernFix`, `FTB Chunks` (giới hạn force-load cá nhân/team & chế độ offline), cờ cứu hộ `Forge`, trình sửa tệp `.toml`/`.json`/`.js`/`.properties` có kiểm tra cú pháp và tạo `.bak`, Config Linter chấm điểm cấu hình, bật/tắt mod, cập nhật gói bảo toàn `world/`, Watchdog chống crash loop, lịch restart tự động, chống Sleep, tùy chọn tự chạy cùng Windows và **Cẩm nang tích hợp** (mẫu cấu hình VPS tự điền IP Tailscale & 5 quy trình xử lý sự cố).
 
 **Lưu ý tài khoản:** Mặc định bật xác thực Minecraft (`online-mode=true`). Chỉ tắt xác thực khi cả nhóm dùng LAN hoặc VPN riêng đáng tin cậy (như Tailscale); hồ sơ ngoại tuyến của CiscoLauncher cần chế độ này, nhưng người khác có thể giả tên và việc đổi chế độ có thể làm thay đổi UUID nhân vật.
 
 ### 📥 Cách Cài Nhanh (Khuyên Dùng)
-1. Tải **`CiscoLauncher.exe`** tại trang [**Releases mới nhất (V3.1.5)**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest).
+1. Tải **`CiscoLauncher.exe`** tại trang [**Releases mới nhất (V3.2)**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/latest).
 2. Đặt vào một thư mục riêng không dấu tiếng Việt (ví dụ `D:\DragonFyre GodMod\`) rồi mở lên.
 3. Chờ launcher tự tải & xác thực tệp, chọn **Hồ Sơ Tối Ưu** vừa với máy bạn trong tab **Tối Ưu**, nhập tên nhân vật và bấm **Vào Game**!
 
 <details>
 <summary>📦 Hoặc tải thủ công Full Pack / Delta Patch & xem thông số kỹ thuật</summary>
 
-- **Phiên bản hiện tại:** `V3.1.5` · Minecraft `1.20.1` · Forge `47.4.29` · `353` mods JAR (`2` Java mod tùy chỉnh: `dragonfyre_astral`, `dragonfyre_effect_fix`) · `38` KubeJS scripts (`4` startup / `22` server / `12` client).
-- **Link tải thủ công toàn bộ gói (Full 2 phần + 10 gói Delta Patch V2.6→V3.1.4 lên V3.1.5):** [**GitHub Releases — Tag `v3.1.5`**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/tag/v3.1.5)
+- **Phiên bản hiện tại:** `V3.2` · Minecraft `1.20.1` · Forge `47.4.29` · `353` mods JAR (`2` Java mod tùy chỉnh: `dragonfyre_astral` v6.0.0, `dragonfyre_effect_fix`) · `40` KubeJS scripts (`5` startup / `22` server / `13` client).
+- **Link tải thủ công toàn bộ gói (Full + các gói Delta Patch lên V3.2):** [**GitHub Releases — Tag `v3.2`**](https://github.com/PMH25-cs/dragonfyre-godmod-releases/releases/tag/v3.2)
 
 | Hồ Sơ Tối Ưu (CiscoLauncher) | Máy Khuyên Dùng | RAM JVM | Tầm Nhìn |
 | :--- | :--- | :---: | :---: |
@@ -218,9 +218,10 @@ Từ **CiscoLauncher v1.10.0**, cùng một tệp `CiscoLauncher.exe` tích hợ
 </details>
 
 <details>
-<summary>📜 Xem tóm tắt hành trình các phiên bản (V2.0 → V3.1.5)</summary>
+<summary>📜 Xem tóm tắt hành trình các phiên bản (V2.0 → V3.2)</summary>
 
-- **V3.1.5:** Cho phép người chơi bình thường không đeo *Ring of the Seven Curses* chế tạo toàn bộ 43 vật phẩm bị nguyền rủa (*Enigmatic Legacy* & *Enigmatic Addons*), đồng bộ hiển thị/tự điền `+` trên EMI/JEI và mở khóa đủ 17 công thức trong Recipe Book (`ZZZ_CiscoRPG_Master_Data`); đồng thời mã hóa toàn bộ mô tả/chỉ số/phù phép (kể cả dòng bổ sung từ Apotheosis/Curios/KubeJS/EMI và khung xem trước `player == null`) nhưng giữ nguyên dòng tên vật phẩm cùng dòng cảnh báo đỏ sẫm, làm mới cache tìm kiếm tooltip khi đổi nhẫn/Creative, và siết chặt chặn sử dụng trên mọi cơ chế (chuột phải, đánh cận chiến, ăn/đỡ khiên, Curios kèm tự hoàn trả đồ đeo lậu từ save cũ, chỉ số cầm tay/tay phụ, nội tại túi đồ & phím tắt, Đe nạp *Totem of Malice*, và dùng *Curse Transposer*/*Bless Amplifier* trong bàn chế tạo).
+- **V3.2:** Nâng cấp 4 Thần Khí còn lại lên mô hình 3D chạm khắc (`40–46` khối) + texture HD động + hào quang & kỹ năng 3D OpenGL không pixel (`dragonfyre_astral` v6.0.0) + 12 âm thanh `.ogg` riêng; mở rộng *Boss Combat Overhaul v2* sang 9 Boss Tier 4–5 (vòng cảnh báo 2 lớp & HUD phía máy khách, chống stun-lock 2 chiều, trọng tài đa Boss 48m trong Gateway, cân bằng *Ignis* & *Fractured Apostle*); dọn sạch lỗi bảng rương loot, 15 lỗi/cảnh báo Apoli, 2 công thức hỏng, tương thích `mob_weapon_api × Cataclysm 3.31` và khôi phục `ResourceLocationDedupe`; đại tu toàn bộ 9 sách Patchouli (`367 → 0` trang tràn, `100%` khớp trang EN/VI) + 3 sách mod + 41 tệp FTB Quests, xóa 28 ngôn ngữ thừa ngoài Anh–Việt, dịch 386 chuỗi văn xuôi sót và nâng `loc_lint.py` lên 14 cổng (`0` lỗi); ra mắt `CiscoLauncher v1.11.0` (tự sao lưu & khôi phục thế giới an toàn, kiểm tra phiên bản Server–Client BCC & IPv6, Crash Doctor + 5 phiên log + xuất báo cáo ẩn danh 1-click, nền tĩnh máy yếu, tinh chỉnh từng mục ServerCore, nhận diện >99% thông điệp tử vong mod).
+- **V3.1.5:** Cho phép người chơi bình thường không đeo *Ring of the Seven Curses* chế tạo toàn bộ 43 vật phẩm bị nguyền rủa (*Enigmatic Legacy* & *Enigmatic Addons*), đồng bộ hiển thị/tự điền `+` trên EMI/JEI và mở khóa đủ 17 công thức trong Recipe Book (`ZZZ_CiscoRPG_Master_Data`); đồng thời mã hóa toàn bộ mô tả/chỉ số/phù phép (kể cả dòng bổ sung từ Apotheosis/Curios/KubeJS/EMI và khung xem trước `player == null`) nhưng giữ nguyên dòng tên vật phẩm cùng dòng cảnh báo đỏ sẫm, làm mới cache tìm kiếm tooltip khi đổi nhẫn/Creative, và siết chặt chặn sử dụng trên mọi cơ chế (chuột phải, đánh cận chiến, ăn/đỡ khiên, Curios kèm tự hoàn trả đồ đeo lậu từ save cũ, chỉ số cầm tay/tay phụ, nội tại túi đồ & phím tắt, Đe nạp *Totem of Malice*, và dùng *Curse Transposer*/*Bless Amplifier* trong bàn chế tạo); bổ sung chế độ Chỉ chạy Server & Bảng điều khiển 7 tab trong `CiscoLauncher v1.10.0`.
 - **V3.1.4:** Kích hoạt chỉ số May Mắn (`Luck`) trên cả 6 nhóm rương công trình (giữ nguyên tuyệt đối tỷ lệ Xu & Túi Quà), bổ sung dàn vũ khí độc bản hiếm/cực hiếm theo từng bậc (loại trừ vũ khí thức tỉnh, Radiant Ruby và endgame) cùng tỷ lệ nhỏ nguyên liệu quý như `Chaos Ingot` (`<1%` ở mức Luck cơ bản tại The End), đồng thời nới nhẹ tỷ lệ xuất hiện đồ Affix & Ngọc khảm Apotheosis.
 
 - **V3.1.3:** Cân bằng lại mật độ công trình Boss lớn (Cataclysm, BOMD, Legendary Monsters, Woodland Mansion, Aether) và mở rộng bán kính tìm kiếm (`map=75`, `global=100`, `locate=130`), khôi phục quần xã BWG & Ars Nouveau cho Tiền Đồn/Làng/Stronghold, khóa phân tầng độ hiếm Apotheosis cho The Aether, bổ sung đủ khuôn rèn BetterNether vào trao đổi Piglin và sửa lỗi bảng rơi rỗng/thừa.

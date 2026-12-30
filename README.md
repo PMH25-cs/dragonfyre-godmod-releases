@@ -123,7 +123,7 @@ flowchart LR
 
 ### ⚔️ Vũ Khí Mới & Bộ 5 Thần Khí Tối Thượng (Đại Tu Pixel-Art Động & VFX Đồng Bộ Màu ở V3.2)
 
-Để người chơi có thêm mục tiêu săn tìm thú vị, mình bổ sung lộ trình nâng cấp 2 tầng: từ **13 Vũ Khí Thức Tỉnh (*Awakened Weapons* · sẵn 4 Sockets)** rèn từ nguyên liệu Boss, tiến tới rèn **Khối Frigidium** + vật phẩm đặc biệt **Celestial Sovereign Ingot** để đúc nên **5 Thần Khí Tối Thượng**. Từ **V3.2**, cả **4 Thần Khí còn lại** được đại tu bằng **pixel-art `256×256` động 60 khung hình chuẩn Minecraft + hào quang cầm tay, vệt chém *Better Combat* & tuyệt kỹ 3D OpenGL đồng bộ 100% bảng màu (`dragonfyre_astral` v6.1.0) + 12 âm thanh `.ogg` riêng** ngang hàng *Astral Horizon Bow*:
+Để người chơi có thêm mục tiêu săn tìm thú vị, mình bổ sung lộ trình nâng cấp 2 tầng: từ **13 Vũ Khí Thức Tỉnh (*Awakened Weapons* · sẵn 4 Sockets)** rèn từ nguyên liệu Boss, tiến tới rèn **Khối Frigidium** + vật phẩm đặc biệt **Celestial Sovereign Ingot** để đúc nên **5 Thần Khí Tối Thượng**. Từ **V3.2**, cả **4 Thần Khí còn lại** được đại tu bằng **pixel-art `256×256` động 60 khung hình chuẩn Minecraft + hào quang cầm tay, vệt chém *Better Combat* & tuyệt kỹ 3D OpenGL cong mượt không góc nhọn, đồng bộ 100% bảng màu (`dragonfyre_astral` v6.2.0, đã kiểm thử thực tế dưới Complementary Reimagined Shaders) + 12 âm thanh `.ogg` riêng** ngang hàng *Astral Horizon Bow*:
 
 | Thần Khí Mới | Điều Kiện Sở Hữu | Chiêu Thức & Điểm Thú Vị Riêng |
 | :--- | :--- | :--- |

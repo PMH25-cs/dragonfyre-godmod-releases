@@ -123,7 +123,7 @@ flowchart LR
 
 ### ⚔️ New Weapons & The 5 Celestial Relics (60-Frame Pixel-Art & Color-Synced VFX Overhaul in V3.2)
 
-For players who love chasing iconic endgame gear, this reconfig adds a two-tier progression: **13 Boss-Forged Awakened Weapons** (pre-forged with 4 sockets) upgrading through two new special materials — **Frigidium Block** and **Celestial Sovereign Ingot** — into **5 Celestial Relics**. In **V3.2**, all **4 remaining Celestial Relics** have been overhauled into **crisp `256×256` 60-frame animated Minecraft pixel art + 100% color-synchronized *Better Combat* trails, held auras, and 3D OpenGL skill VFX (`dragonfyre_astral` v6.1.0) + 12 bespoke `.ogg` audio cues**, matching *Astral Horizon Bow*:
+For players who love chasing iconic endgame gear, this reconfig adds a two-tier progression: **13 Boss-Forged Awakened Weapons** (pre-forged with 4 sockets) upgrading through two new special materials — **Frigidium Block** and **Celestial Sovereign Ingot** — into **5 Celestial Relics**. In **V3.2**, all **4 remaining Celestial Relics** have been overhauled into **crisp `256×256` 60-frame animated Minecraft pixel art + 100% color-synchronized *Better Combat* trails, held auras, and silky zero-sharp-corner 3D OpenGL skill VFX (`dragonfyre_astral` v6.2.0, live-verified on RTX 3050 + Complementary Reimagined Shaders) + 12 bespoke `.ogg` audio cues**, matching *Astral Horizon Bow*:
 
 | Celestial Relic | Survival Mastery Requirements | Signature Ultimate & Identity |
 | :--- | :--- | :--- |
